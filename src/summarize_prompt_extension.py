@@ -22,7 +22,7 @@ def main():
     df = pd.DataFrame(records)
     output=[]
     for (model,task),g in df.groupby(['model_id','task']):
-        for condition in ('cot','cot_rag','zero_cot','least_to_most','schema_alt','cot_neutral','cot_rag_neutral','baseline_noexample','cot_rag_noexample'):
+        for condition in ('cot','cot_rag','zero_cot','least_to_most','fewshot_cot','multimodal_cot','schema_alt','cot_neutral','cot_rag_neutral','baseline_noexample','cot_rag_noexample'):
             reference='baseline_neutral' if condition.endswith('_neutral') else ('baseline_noexample' if condition=='cot_rag_noexample' else 'baseline')
             base=g[g.condition==reference].set_index('example_id')
             if base.empty: continue

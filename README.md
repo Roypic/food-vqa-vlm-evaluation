@@ -156,6 +156,20 @@ Slurm templates are in [`slurm/`](slurm/). Set the paths and cluster resource di
     └── summarize_phi4_extension.py
 ```
 
+## Follow-up analyses (November 2026)
+
+- CoT variants (zero-shot, one-shot, least-to-most, multimodal adaptation): [`results/prompt_extension/cot_paper_comparison.md`](results/prompt_extension/cot_paper_comparison.md).
+- Auditable harness (the model selects FDC records and grams; code computes totals): strict report in [`REPORT.md`](results/trust_harness/REPORT.md), post-hoc rescoring in [`RESCORED.md`](results/trust_harness/RESCORED.md).
+- Mean/median reference and paired intervals for CoT and CoT + RAG: [`results/references/`](results/references/). The direct baselines of the Qwen and Phi-4 models are not significantly better than a leave-one-out mean guess; Qwen3 text CoT + RAG is (-44.6 kcal, 95% CI [-82.1, -6.2]).
+
+These scripts read private per-example files and cannot run from this repository alone:
+
+```bash
+python src/constant_reference.py PER_EXAMPLE_CSV OUT_JSON
+python src/paired_ci_main.py PER_EXAMPLE_CSV OUT_JSON
+python src/rescore_auditable_harness.py PROJECT_ROOT OUT_JSON
+```
+
 ## Data and scope
 
 The supplied archive is an evaluation set and is not redistributed here. Raw images, workbooks, the FDC subset, model weights, caches, raw generations, cluster logs, and the generated slide deck are excluded. The slide deck embeds supplied meal images, so it remains a local project artifact pending confirmation of redistribution rights.
