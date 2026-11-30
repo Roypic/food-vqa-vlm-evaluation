@@ -12,6 +12,8 @@ models/
 .cache/
 results/requests/
 results/predictions/
+results/**/predictions/
+results/**/requests/
 results/slurm/
 results/per_example.jsonl
 *.safetensors

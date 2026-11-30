@@ -1,0 +1,202 @@
+{
+  "paired": [
+    {
+      "model": "qwen2_5_vl_7b",
+      "task": "image_nutrition",
+      "metric": "energy_kcal",
+      "n": 0,
+      "original_mae": null,
+      "harness_mae": null,
+      "delta": null,
+      "interval": null
+    },
+    {
+      "model": "qwen2_5_vl_7b",
+      "task": "image_nutrition",
+      "metric": "carb_g",
+      "n": 0,
+      "original_mae": null,
+      "harness_mae": null,
+      "delta": null,
+      "interval": null
+    },
+    {
+      "model": "qwen2_5_vl_7b",
+      "task": "image_nutrition",
+      "metric": "protein_g",
+      "n": 0,
+      "original_mae": null,
+      "harness_mae": null,
+      "delta": null,
+      "interval": null
+    },
+    {
+      "model": "qwen2_5_vl_7b",
+      "task": "image_nutrition",
+      "metric": "fat_g",
+      "n": 0,
+      "original_mae": null,
+      "harness_mae": null,
+      "delta": null,
+      "interval": null
+    },
+    {
+      "model": "qwen2_5_vl_7b",
+      "task": "text_nutrition",
+      "metric": "energy_kcal",
+      "n": 0,
+      "original_mae": null,
+      "harness_mae": null,
+      "delta": null,
+      "interval": null
+    },
+    {
+      "model": "qwen2_5_vl_7b",
+      "task": "text_nutrition",
+      "metric": "carb_g",
+      "n": 0,
+      "original_mae": null,
+      "harness_mae": null,
+      "delta": null,
+      "interval": null
+    },
+    {
+      "model": "qwen2_5_vl_7b",
+      "task": "text_nutrition",
+      "metric": "protein_g",
+      "n": 0,
+      "original_mae": null,
+      "harness_mae": null,
+      "delta": null,
+      "interval": null
+    },
+    {
+      "model": "qwen2_5_vl_7b",
+      "task": "text_nutrition",
+      "metric": "fat_g",
+      "n": 0,
+      "original_mae": null,
+      "harness_mae": null,
+      "delta": null,
+      "interval": null
+    },
+    {
+      "model": "qwen3_vl_4b",
+      "task": "image_nutrition",
+      "metric": "energy_kcal",
+      "n": 2,
+      "original_mae": 294.67956486049,
+      "harness_mae": 136.72956486049003,
+      "delta": -157.95,
+      "interval": [
+        -222.0,
+        -93.89999999999998
+      ]
+    },
+    {
+      "model": "qwen3_vl_4b",
+      "task": "image_nutrition",
+      "metric": "carb_g",
+      "n": 2,
+      "original_mae": 26.582416071735956,
+      "harness_mae": 10.939416071735954,
+      "delta": -15.643,
+      "interval": [
+        -29.0,
+        -2.2860000000000014
+      ]
+    },
+    {
+      "model": "qwen3_vl_4b",
+      "task": "image_nutrition",
+      "metric": "protein_g",
+      "n": 2,
+      "original_mae": 0.6727509192662495,
+      "harness_mae": 6.4707509192662505,
+      "delta": 5.798000000000001,
+      "interval": [
+        5.496000000000002,
+        6.1
+      ]
+    },
+    {
+      "model": "qwen3_vl_4b",
+      "task": "image_nutrition",
+      "metric": "fat_g",
+      "n": 2,
+      "original_mae": 16.60491735606305,
+      "harness_mae": 10.82091735606305,
+      "delta": -5.784000000000001,
+      "interval": [
+        -9.2,
+        -2.368000000000002
+      ]
+    },
+    {
+      "model": "qwen3_vl_4b",
+      "task": "text_nutrition",
+      "metric": "energy_kcal",
+      "n": 16,
+      "original_mae": 148.9375,
+      "harness_mae": 0.22500000000000497,
+      "delta": -148.71249999999998,
+      "interval": [
+        -197.36953125,
+        -103.86140625000003
+      ]
+    },
+    {
+      "model": "qwen3_vl_4b",
+      "task": "text_nutrition",
+      "metric": "carb_g",
+      "n": 16,
+      "original_mae": 15.561875,
+      "harness_mae": 0.02337500000000059,
+      "delta": -15.538499999999999,
+      "interval": [
+        -22.262878124999997,
+        -9.328735937499996
+      ]
+    },
+    {
+      "model": "qwen3_vl_4b",
+      "task": "text_nutrition",
+      "metric": "protein_g",
+      "n": 16,
+      "original_mae": 10.6515625,
+      "harness_mae": 0.022812499999998653,
+      "delta": -10.62875,
+      "interval": [
+        -16.091193750000002,
+        -5.772193750000003
+      ]
+    },
+    {
+      "model": "qwen3_vl_4b",
+      "task": "text_nutrition",
+      "metric": "fat_g",
+      "n": 16,
+      "original_mae": 6.054375,
+      "harness_mae": 0.02087499999999981,
+      "delta": -6.0335,
+      "interval": [
+        -9.6282734375,
+        -3.3395937500000015
+      ]
+    }
+  ],
+  "failures": {
+    "qwen2_5_vl_7b::image_nutrition": {
+      "invalid_strict_json": 20
+    },
+    "qwen2_5_vl_7b::text_nutrition": {
+      "invalid_strict_json": 50
+    },
+    "qwen3_vl_4b::image_nutrition": {
+      "invalid_envelope": 18
+    },
+    "qwen3_vl_4b::text_nutrition": {
+      "invalid_envelope": 34
+    }
+  }
+}
