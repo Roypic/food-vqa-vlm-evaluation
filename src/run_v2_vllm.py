@@ -14,9 +14,9 @@ G = {
 
 def main():
     p = argparse.ArgumentParser(); p.add_argument('--input', type=Path, required=True); p.add_argument('--output', type=Path, required=True); p.add_argument('--model', required=True); p.add_argument('--model-id', required=True)
-    p.add_argument('--limit-examples', type=int); p.add_argument('--max-reasoning', type=int, default=2048); p.add_argument('--gpu-mem', type=float, default=0.88); a = p.parse_args()
+    p.add_argument('--limit-examples', type=int); p.add_argument('--max-reasoning', type=int, default=2048); p.add_argument('--gpu-mem', type=float, default=0.88); p.add_argument('--family', choices=['qwen', 'internvl', 'smolvlm', 'phi4'], default='qwen'); a = p.parse_args()
     from PIL import Image
-    from transformers import AutoProcessor
+    from transformers import AutoProcessor, AutoTokenizer
     from vllm import LLM, SamplingParams
     from vllm.sampling_params import StructuredOutputsParams
     rows = [json.loads(l) for l in a.input.read_text().splitlines() if l.strip()]
@@ -24,20 +24,31 @@ def main():
         keep = {f'Meal{i:02d}' for i in range(a.limit_examples)} | {f'Q{i+1:02d}' for i in range(a.limit_examples)}; rows = [r for r in rows if r['example_id'] in keep]
     if not rows or a.output.exists(): raise ValueError('empty input or output exists')
     a.output.parent.mkdir(parents=True, exist_ok=True)
-    proc = AutoProcessor.from_pretrained(a.model)
-    llm = LLM(model=a.model, max_model_len=12288, gpu_memory_utilization=a.gpu_mem, limit_mm_per_prompt={'image': 1, 'video': 0}, mm_processor_kwargs={'min_pixels': 256*28*28, 'max_pixels': 1280*28*28}, seed=0, max_num_seqs=32, enforce_eager=True)
+    qwen = a.family == 'qwen'; extra = {}
+    proc = AutoProcessor.from_pretrained(a.model) if a.family in ('qwen', 'smolvlm') else AutoTokenizer.from_pretrained(a.model, trust_remote_code=True)
+    if qwen: extra['mm_processor_kwargs'] = {'min_pixels': 256*28*28, 'max_pixels': 1280*28*28}
+    if a.family == 'phi4': extra.update(enable_lora=True, max_lora_rank=320)
+    if not qwen: extra['trust_remote_code'] = True
+    llm = LLM(model=a.model, max_model_len=8192 if a.family == 'smolvlm' else 12288, gpu_memory_utilization=a.gpu_mem, limit_mm_per_prompt={'image': 1, **({'video': 0} if qwen else {})}, seed=0, max_num_seqs=32 if a.family != 'phi4' else 8, enforce_eager=True, **extra)
+    lora = None
+    if a.family == 'phi4':
+        from vllm.lora.request import LoRARequest
+        lora = LoRARequest('vision', 1, str(Path(a.model) / 'vision-lora'))
     cache = {}
     def img(x):
         if x not in cache: cache[x] = Image.open(x).convert('RGB')
         return cache[x]
     def render(r, turns):   # turns: alternating user/assistant texts
+        if a.family in ('internvl', 'phi4'):
+            tag = '<image>\n' if a.family == 'internvl' else '<|image_1|>'
+            return proc.apply_chat_template([{'role': 'user' if i % 2 == 0 else 'assistant', 'content': (tag if r['image'] and i == 0 else '') + t} for i, t in enumerate(turns)], tokenize=False, add_generation_prompt=True)
         msgs = []
         for i, t in enumerate(turns):
             if i % 2 == 0: msgs.append({'role': 'user', 'content': ([{'type': 'image'}] if r['image'] and i == 0 else []) + [{'type': 'text', 'text': t}]})
             else: msgs.append({'role': 'assistant', 'content': [{'type': 'text', 'text': t}]})
         return proc.apply_chat_template(msgs, tokenize=False, add_generation_prompt=True)
     def gen(items, sp):
-        out = llm.generate([{'prompt': t, **({'multi_modal_data': {'image': img(r['image'])}} if r['image'] else {})} for r, t in items], sp)
+        out = llm.generate([{'prompt': t, **({'multi_modal_data': {'image': img(r['image'])}} if r['image'] else {})} for r, t in items], sp, **({'lora_request': [lora if r['image'] else None for r, _ in items]} if lora else {}))
         return [(o.outputs[0].text, 'final_marker' if o.outputs[0].stop_reason == STOP else o.outputs[0].finish_reason) for o in out]
     free = SamplingParams(temperature=0, max_tokens=a.max_reasoning, stop=[STOP])
     plain = SamplingParams(temperature=0, max_tokens=a.max_reasoning)
