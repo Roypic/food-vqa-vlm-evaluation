@@ -2,6 +2,34 @@
 
 This repository evaluates off-the-shelf vision-language models below 70B on food recognition and nutrition estimation, without fine-tuning. It implements the assignment's primary experiment: two comparable VLMs, open-ended and closed-set image recognition, image nutrition estimation with correct food labels, free-text nutrition questions, and baseline/CoT/CoT + RAG prompting.
 
+## v2: free reasoning and structured decoding (December 2026)
+
+The v1 CoT prompts asked for JSON only, limited reasoning to 80 words, and placed `reasoning_summary` after the totals, so in the prescribed order the reasoning could not inform the prediction. v1 also contained numerical examples. v1 results below are kept as reported, but they **should not be used to judge whether CoT helps**. v2 lets the model reason freely first, constrains only the final JSON, removes numerical examples, and adds RAG-only. Protocol: [`docs/free_reasoning_protocol.md`](docs/free_reasoning_protocol.md); all tables: [`results/v2/RESULTS.md`](results/v2/RESULTS.md).
+
+Energy MAE (kcal), totals output; paired change vs baseline with bootstrap 95% CI. 1,980 answers, all with valid JSON.
+
+| Model, task | Baseline | CoT | RAG only | CoT + RAG | CoT + RAG vs baseline |
+|---|---:|---:|---:|---:|---:|
+| Qwen3-VL-4B, text | 125.3 | 111.5 | 182.1 | 3.9 | -121.3 [-153.5, -92.8] |
+| Qwen2.5-VL-7B, text | 156.8 | 346.6 | 284.0 | 111.5 (median error 0.3) | -45.3 [-182.8, 192.1] |
+| Qwen3-VL-4B, image | 171.1 | 170.8 | 218.3 | 220.3 | +49.2 [-18.5, 122.1] |
+| Qwen2.5-VL-7B, image | 177.7 | 468.9 | 202.5 | 240.0 | +62.3 [-15.5, 166.5] |
+
+- Text: retrieval and reasoning work together. Neither alone helps; CoT + RAG is nearly exact for Qwen3. For Qwen2.5 the mean is driven by one answer that is ten times too large. The questions state grams, and the targets appear to use the same FDC values, so this is lookup and arithmetic rather than nutrition estimation in general.
+- Images: no condition is significantly better than the baseline.
+- Of 26 comparisons with the baseline, 1 is significantly better and 9 worse (uncorrected).
+- Recognition: no CoT variant significantly improves item recall (16 comparisons); two are worse for Qwen2.5 closed-set.
+- In the items output without records, Qwen3 CoT often loops while inventing FDC IDs (33 of 50 text and 10 of 20 image answers reach the reasoning cap); that cell should not be interpreted.
+- v2 uses a different inference stack and was designed after the v1 results were known, so it is a corrected rerun, not an independent confirmation.
+
+```bash
+python src/build_v2_requests.py --data-root data/raw --out REQUESTS.jsonl
+python src/run_v2_vllm.py --input REQUESTS.jsonl --output PREDICTIONS/MODEL_ID.jsonl --model MODEL --model-id MODEL_ID   # vLLM 0.12
+python src/score_v2.py --data-root data/raw --predictions PREDICTIONS --requests REQUESTS.jsonl --out results/v2
+```
+
+The v1 RAG arithmetic audit identifies inconsistencies between reported totals and cited records, not their causes (internal knowledge, a different record, rounding or arithmetic). The code-computed totals in `results/trust_harness/` are a hybrid system and a separate exploration.
+
 ## Current status
 
 | Work package | Status | Evidence |
@@ -59,7 +87,7 @@ Each nutrient cell is `MAE / MAPE`; coverage is the share of responses with four
 | Qwen3-VL-4B | CoT | 100% | 172.6 / 38.7% | 41.7 / 42.2% | 6.2 / 52.5% | **11.2 / 109.9%** |
 | Qwen3-VL-4B | CoT + RAG | 95% | 233.6 / 51.4% | 49.7 / 54.4% | 7.8 / 44.2% | 11.7 / 88.7% |
 
-RAG did not improve image nutrition. Once food identity is known, uncertainty in visible portion mass remains the main bottleneck.
+RAG did not improve image nutrition. Portion mass errors are large, but these data do not separate them from other error sources.
 
 ### Free-text nutrition questions
 
@@ -158,7 +186,7 @@ Slurm templates are in [`slurm/`](slurm/). Set the paths and cluster resource di
 
 ## Follow-up analyses (November 2026)
 
-- CoT variants (zero-shot, one-shot, least-to-most, multimodal adaptation): [`results/prompt_extension/cot_paper_comparison.md`](results/prompt_extension/cot_paper_comparison.md).
+- v1 CoT variants, code in `src/run_cot_paper_extensions.py` (zero-shot, one-shot, least-to-most, multimodal adaptation): [`results/prompt_extension/cot_paper_comparison.md`](results/prompt_extension/cot_paper_comparison.md).
 - Auditable harness (the model selects FDC records and grams; code computes totals): strict report in [`REPORT.md`](results/trust_harness/REPORT.md), post-hoc rescoring in [`RESCORED.md`](results/trust_harness/RESCORED.md).
 - Mean/median reference and paired intervals for CoT and CoT + RAG: [`results/references/`](results/references/). The direct baselines of the Qwen and Phi-4 models are not significantly better than a leave-one-out mean guess; Qwen3 text CoT + RAG is (-44.6 kcal, 95% CI [-82.1, -6.2]).
 
