@@ -1,0 +1,7651 @@
+{
+ "recognition": [
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_closed",
+   "cond": "baseline",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 36,
+   "false_positive": 11,
+   "false_negative": 8,
+   "item_accuracy_micro_recall": 0.8181818181818182,
+   "micro_precision": 0.7659574468085106,
+   "micro_f1": 0.7912087912087913,
+   "exact_meal_set_accuracy": 0.5,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_closed",
+   "cond": "cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 33,
+   "false_positive": 12,
+   "false_negative": 11,
+   "item_accuracy_micro_recall": 0.75,
+   "micro_precision": 0.7333333333333333,
+   "micro_f1": 0.7415730337078651,
+   "exact_meal_set_accuracy": 0.45,
+   "closed_set_out_of_vocabulary_predictions": 3,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 123.5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_closed",
+   "cond": "mm_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 31,
+   "false_positive": 12,
+   "false_negative": 13,
+   "item_accuracy_micro_recall": 0.7045454545454546,
+   "micro_precision": 0.7209302325581395,
+   "micro_f1": 0.7126436781609196,
+   "exact_meal_set_accuracy": 0.45,
+   "closed_set_out_of_vocabulary_predictions": 3,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 180.5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_closed",
+   "cond": "oneshot_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 29,
+   "false_positive": 11,
+   "false_negative": 15,
+   "item_accuracy_micro_recall": 0.6590909090909091,
+   "micro_precision": 0.725,
+   "micro_f1": 0.6904761904761905,
+   "exact_meal_set_accuracy": 0.5,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 96.5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_closed",
+   "cond": "zero_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 34,
+   "false_positive": 8,
+   "false_negative": 10,
+   "item_accuracy_micro_recall": 0.7727272727272727,
+   "micro_precision": 0.8095238095238095,
+   "micro_f1": 0.7906976744186046,
+   "exact_meal_set_accuracy": 0.6,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 103.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_open",
+   "cond": "baseline",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 16,
+   "false_positive": 29,
+   "false_negative": 28,
+   "item_accuracy_micro_recall": 0.36363636363636365,
+   "micro_precision": 0.35555555555555557,
+   "micro_f1": 0.3595505617977528,
+   "exact_meal_set_accuracy": 0.15,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_open",
+   "cond": "cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 16,
+   "false_positive": 28,
+   "false_negative": 28,
+   "item_accuracy_micro_recall": 0.36363636363636365,
+   "micro_precision": 0.36363636363636365,
+   "micro_f1": 0.36363636363636365,
+   "exact_meal_set_accuracy": 0.15,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 96.5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_open",
+   "cond": "mm_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 16,
+   "false_positive": 28,
+   "false_negative": 28,
+   "item_accuracy_micro_recall": 0.36363636363636365,
+   "micro_precision": 0.36363636363636365,
+   "micro_f1": 0.36363636363636365,
+   "exact_meal_set_accuracy": 0.15,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 158.5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_open",
+   "cond": "oneshot_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 18,
+   "false_positive": 26,
+   "false_negative": 26,
+   "item_accuracy_micro_recall": 0.4090909090909091,
+   "micro_precision": 0.4090909090909091,
+   "micro_f1": 0.4090909090909091,
+   "exact_meal_set_accuracy": 0.25,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 70.5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_open",
+   "cond": "zero_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 16,
+   "false_positive": 28,
+   "false_negative": 28,
+   "item_accuracy_micro_recall": 0.36363636363636365,
+   "micro_precision": 0.36363636363636365,
+   "micro_f1": 0.36363636363636365,
+   "exact_meal_set_accuracy": 0.15,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 84.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_closed",
+   "cond": "baseline",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 37,
+   "false_positive": 6,
+   "false_negative": 7,
+   "item_accuracy_micro_recall": 0.8409090909090909,
+   "micro_precision": 0.8604651162790697,
+   "micro_f1": 0.8505747126436781,
+   "exact_meal_set_accuracy": 0.7,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_closed",
+   "cond": "cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 36,
+   "false_positive": 7,
+   "false_negative": 8,
+   "item_accuracy_micro_recall": 0.8181818181818182,
+   "micro_precision": 0.8372093023255814,
+   "micro_f1": 0.8275862068965518,
+   "exact_meal_set_accuracy": 0.6,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 4,
+   "no_final_marker": 4,
+   "median_reasoning_words": 106.5
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_closed",
+   "cond": "mm_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 37,
+   "false_positive": 7,
+   "false_negative": 7,
+   "item_accuracy_micro_recall": 0.8409090909090909,
+   "micro_precision": 0.8409090909090909,
+   "micro_f1": 0.8409090909090909,
+   "exact_meal_set_accuracy": 0.7,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 4,
+   "no_final_marker": 0,
+   "median_reasoning_words": 287.5
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_closed",
+   "cond": "oneshot_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 37,
+   "false_positive": 6,
+   "false_negative": 7,
+   "item_accuracy_micro_recall": 0.8409090909090909,
+   "micro_precision": 0.8604651162790697,
+   "micro_f1": 0.8505747126436781,
+   "exact_meal_set_accuracy": 0.7,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 3,
+   "no_final_marker": 3,
+   "median_reasoning_words": 156.5
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_closed",
+   "cond": "zero_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 37,
+   "false_positive": 5,
+   "false_negative": 7,
+   "item_accuracy_micro_recall": 0.8409090909090909,
+   "micro_precision": 0.8809523809523809,
+   "micro_f1": 0.8604651162790699,
+   "exact_meal_set_accuracy": 0.65,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 2,
+   "no_final_marker": 2,
+   "median_reasoning_words": 131.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_open",
+   "cond": "baseline",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 18,
+   "false_positive": 31,
+   "false_negative": 26,
+   "item_accuracy_micro_recall": 0.4090909090909091,
+   "micro_precision": 0.3673469387755102,
+   "micro_f1": 0.3870967741935484,
+   "exact_meal_set_accuracy": 0.2,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_open",
+   "cond": "cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 18,
+   "false_positive": 26,
+   "false_negative": 26,
+   "item_accuracy_micro_recall": 0.4090909090909091,
+   "micro_precision": 0.4090909090909091,
+   "micro_f1": 0.4090909090909091,
+   "exact_meal_set_accuracy": 0.1,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 84.5
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_open",
+   "cond": "mm_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 15,
+   "false_positive": 30,
+   "false_negative": 29,
+   "item_accuracy_micro_recall": 0.3409090909090909,
+   "micro_precision": 0.3333333333333333,
+   "micro_f1": 0.33707865168539325,
+   "exact_meal_set_accuracy": 0.15,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 220.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_open",
+   "cond": "oneshot_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 20,
+   "false_positive": 24,
+   "false_negative": 24,
+   "item_accuracy_micro_recall": 0.45454545454545453,
+   "micro_precision": 0.45454545454545453,
+   "micro_f1": 0.45454545454545453,
+   "exact_meal_set_accuracy": 0.25,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 135.5
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_open",
+   "cond": "zero_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "true_positive": 18,
+   "false_positive": 29,
+   "false_negative": 26,
+   "item_accuracy_micro_recall": 0.4090909090909091,
+   "micro_precision": 0.3829787234042553,
+   "micro_f1": 0.39560439560439564,
+   "exact_meal_set_accuracy": 0.15,
+   "closed_set_out_of_vocabulary_predictions": 0,
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 119.0
+  }
+ ],
+ "nutrition": [
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "baseline",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 320.13817816014955,
+     "mae_bootstrap_95": [
+      220.97802287391423,
+      441.4135832435491
+     ],
+     "mape_percent": 74.06053097736915,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 57.860779819620554,
+     "mae_bootstrap_95": [
+      24.846394170396543,
+      111.31648140575214
+     ],
+     "mape_percent": 73.9014130550957,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 13.148080757520308,
+     "mae_bootstrap_95": [
+      8.578667835232036,
+      18.029947762383856
+     ],
+     "mape_percent": 64.39001583118302,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 13.324197720500342,
+     "mae_bootstrap_95": [
+      7.360029974122664,
+      21.44447041383388
+     ],
+     "mape_percent": 70.14772684163576,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 253.651525152715,
+   "energy_max_ae": 1002.3252768063999
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 243.0581852981035,
+     "mae_bootstrap_95": [
+      114.43789444522587,
+      446.7683946204247
+     ],
+     "mape_percent": 102.25207187930293,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 48.37672302315764,
+     "mae_bootstrap_95": [
+      16.330082724290623,
+      101.36895993276794
+     ],
+     "mape_percent": 73.72864887128567,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 10.589724014189553,
+     "mae_bootstrap_95": [
+      5.07458446575165,
+      18.726959878941035
+     ],
+     "mape_percent": 145.55723937381921,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 10.893992565027139,
+     "mae_bootstrap_95": [
+      5.8589149998950685,
+      17.492212253364677
+     ],
+     "mape_percent": 226.49829926328272,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 2,
+   "median_reasoning_words": 246.5,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 123.21303665175498,
+   "energy_max_ae": 1976.11423336484
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 187.43146374666748,
+     "mae_bootstrap_95": [
+      119.23383474256293,
+      266.44387573664307
+     ],
+     "mape_percent": 40.82027196309868,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 45.65331275897119,
+     "mae_bootstrap_95": [
+      15.406072506545417,
+      98.25362700335442
+     ],
+     "mape_percent": 47.406977713453784,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 8.252703256274089,
+     "mae_bootstrap_95": [
+      4.919800438907711,
+      12.13086127146005
+     ],
+     "mape_percent": 42.694487742947224,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 9.332714653970758,
+     "mae_bootstrap_95": [
+      5.697037427447662,
+      13.605569960321521
+     ],
+     "mape_percent": 50.08708927095586,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 1,
+   "median_reasoning_words": 362.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 100.17668637722002,
+   "energy_max_ae": 596.5252768063999
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 171.7354781971075,
+     "mae_bootstrap_95": [
+      101.14636466840209,
+      252.28162719640608
+     ],
+     "mape_percent": 46.04782019239529,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 45.20291675001333,
+     "mae_bootstrap_95": [
+      13.669000283846032,
+      98.95362257086617
+     ],
+     "mape_percent": 60.93601070490017,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 5.83636473724235,
+     "mae_bootstrap_95": [
+      3.440672890878331,
+      8.621133773702493
+     ],
+     "mape_percent": 39.089073631867095,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 7.823495728489152,
+     "mae_bootstrap_95": [
+      3.8193404262993766,
+      12.646062932980936
+     ],
+     "mape_percent": 51.37485168176276,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 94.28342790565748,
+   "energy_max_ae": 698.0252768063999
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "baseline",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 177.67490153932746,
+     "mae_bootstrap_95": [
+      114.41552555191181,
+      257.00685320906075
+     ],
+     "mape_percent": 44.017421985901045,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 40.922052110974626,
+     "mae_bootstrap_95": [
+      12.950386095855347,
+      89.6385902557076
+     ],
+     "mape_percent": 38.18950356772052,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 6.497063042559697,
+     "mae_bootstrap_95": [
+      3.9364978119460057,
+      9.351134008951629
+     ],
+     "mape_percent": 54.24268003350966,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 10.407005343590114,
+     "mae_bootstrap_95": [
+      5.820261939465873,
+      16.802276606692196
+     ],
+     "mape_percent": 167.6092458506027,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 130.20840115681,
+   "energy_max_ae": 624.71267803866
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 468.8961055060055,
+     "mae_bootstrap_95": [
+      147.78287278813647,
+      1035.9803401281295
+     ],
+     "mape_percent": 115.2526036745713,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 42.3012049133147,
+     "mae_bootstrap_95": [
+      14.486414760809764,
+      90.27469035690581
+     ],
+     "mape_percent": 52.428668021738034,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 7.988958371144707,
+     "mae_bootstrap_95": [
+      5.170179270767771,
+      11.038270773173343
+     ],
+     "mape_percent": 52.605958626922714,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 13.127356012597811,
+     "mae_bootstrap_95": [
+      7.184246008897872,
+      20.767525794882086
+     ],
+     "mape_percent": 106.5003043187525,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 249.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 143.52781945891746,
+   "energy_max_ae": 5502.05848775294
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 239.953356404842,
+     "mae_bootstrap_95": [
+      139.87999555681617,
+      357.57377041430937
+     ],
+     "mape_percent": 50.71827221495081,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 49.59713342934889,
+     "mae_bootstrap_95": [
+      18.730670472079616,
+      102.13758673274629
+     ],
+     "mape_percent": 63.18395089766227,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 9.931198194651882,
+     "mae_bootstrap_95": [
+      5.2240343355523065,
+      16.09300293794668
+     ],
+     "mape_percent": 49.49273740292441,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 13.816766988362636,
+     "mae_bootstrap_95": [
+      6.560897679575129,
+      23.15024507478324
+     ],
+     "mape_percent": 58.236615062666864,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 369.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 145.25250893483002,
+   "energy_max_ae": 939.55709697502
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 189.021818942111,
+     "mae_bootstrap_95": [
+      120.98638117255427,
+      272.22288231057894
+     ],
+     "mape_percent": 58.620618493136774,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 40.30712272934896,
+     "mae_bootstrap_95": [
+      11.879190115087246,
+      89.70662284484264
+     ],
+     "mape_percent": 41.317318024268054,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 7.4951421123291055,
+     "mae_bootstrap_95": [
+      4.970735944815316,
+      10.443870329428433
+     ],
+     "mape_percent": 64.23296235770096,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 10.15121548329732,
+     "mae_bootstrap_95": [
+      5.998993368952212,
+      16.012556415187312
+     ],
+     "mape_percent": 146.58706064537552,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 39.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 131.16279446503998,
+   "energy_max_ae": 703.71765559474
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 158.9028773576445,
+     "mae_bootstrap_95": [
+      92.15525405974827,
+      241.01563838210097
+     ],
+     "mape_percent": 41.53674815077604,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 42.412773057622616,
+     "mae_bootstrap_95": [
+      15.052435307522533,
+      87.78240488326198
+     ],
+     "mape_percent": 49.540748310668704,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 9.177704357004737,
+     "mae_bootstrap_95": [
+      6.331895011784442,
+      12.280360004307381
+     ],
+     "mape_percent": 82.22663132798722,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 9.24485225722591,
+     "mae_bootstrap_95": [
+      4.043025501825794,
+      16.106036846685576
+     ],
+     "mape_percent": 71.88460891723776,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 310.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 96.19148852077004,
+   "energy_max_ae": 688.5252768063999
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 250.42035839151148,
+     "mae_bootstrap_95": [
+      155.77202774222147,
+      366.6141021686212
+     ],
+     "mape_percent": 55.55484196992087,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 53.88544521936399,
+     "mae_bootstrap_95": [
+      21.941109163173795,
+      107.1752828831349
+     ],
+     "mape_percent": 63.778011958021374,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 9.803594410155387,
+     "mae_bootstrap_95": [
+      6.531177364985139,
+      13.424997085572691
+     ],
+     "mape_percent": 54.7173798338962,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 15.381564443760272,
+     "mae_bootstrap_95": [
+      9.060305068622418,
+      23.6459576782046
+     ],
+     "mape_percent": 85.00473958205666,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 2,
+   "median_reasoning_words": 342.5,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 201.50326101975747,
+   "energy_max_ae": 907.21267803866
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 202.50905101597752,
+     "mae_bootstrap_95": [
+      133.03849605053114,
+      280.1999709295874
+     ],
+     "mape_percent": 45.592081280060846,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 49.25131830689301,
+     "mae_bootstrap_95": [
+      19.380369308395526,
+      100.0675111817727
+     ],
+     "mape_percent": 56.03465918953375,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 10.644400577363403,
+     "mae_bootstrap_95": [
+      7.58195420963468,
+      14.001790658769112
+     ],
+     "mape_percent": 67.30733374361766,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 10.5936682565729,
+     "mae_bootstrap_95": [
+      5.58483169347861,
+      17.021252033694356
+     ],
+     "mape_percent": 50.573272017770435,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 134.58980713494753,
+   "energy_max_ae": 596.5252768063999
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 223.29992976355652,
+     "mae_bootstrap_95": [
+      144.8533505213041,
+      319.61281169318266
+     ],
+     "mape_percent": 53.048100192193814,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 49.88098162670612,
+     "mae_bootstrap_95": [
+      18.642317034262792,
+      102.54382381440442
+     ],
+     "mape_percent": 54.351744058751514,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 9.984761213805012,
+     "mae_bootstrap_95": [
+      5.303173579573493,
+      15.835535752312994
+     ],
+     "mape_percent": 58.64812109274088,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 12.43600476402696,
+     "mae_bootstrap_95": [
+      6.489731115802888,
+      19.71850543849717
+     ],
+     "mape_percent": 83.89488229613744,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 1,
+   "median_reasoning_words": 247.5,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 171.02787280595,
+   "energy_max_ae": 763.5252768063999
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "baseline",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 214.57480000000004,
+     "mae_bootstrap_95": [
+      164.03883,
+      268.82237999999995
+     ],
+     "mape_percent": 44.039374378954946,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 28.3444,
+     "mae_bootstrap_95": [
+      20.601115000000004,
+      37.036685
+     ],
+     "mape_percent": 49.165365188716166,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 12.7372,
+     "mae_bootstrap_95": [
+      9.054219999999997,
+      16.617379999999994
+     ],
+     "mape_percent": 77.1652129368733,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 13.9502,
+     "mae_bootstrap_95": [
+      10.304179999999999,
+      18.01345
+     ],
+     "mape_percent": 108.42502048946352,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 196.0,
+   "energy_max_ae": 729.5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 177.3464,
+     "mae_bootstrap_95": [
+      125.70969000000001,
+      237.37660000000002
+     ],
+     "mape_percent": 35.6326056010404,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 25.8964,
+     "mae_bootstrap_95": [
+      18.11755,
+      35.53320500000001
+     ],
+     "mape_percent": 43.857649517540615,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 10.0846,
+     "mae_bootstrap_95": [
+      6.938584999999999,
+      13.655899999999999
+     ],
+     "mape_percent": 59.3558862108155,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 11.218599999999999,
+     "mae_bootstrap_95": [
+      8.371765,
+      14.30982
+     ],
+     "mape_percent": 65.0104508284395,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 1,
+   "median_reasoning_words": 275.5,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 114.0,
+   "energy_max_ae": 1030.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 0.594999999999996,
+     "mae_bootstrap_95": [
+      0.30299999999999616,
+      1.0440250000000009
+     ],
+     "mape_percent": 0.12709361727861196,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 0.11599999999999977,
+     "mae_bootstrap_95": [
+      0.04059499999999941,
+      0.21880500000000053
+     ],
+     "mape_percent": 0.2216757293076816,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 0.048599999999999886,
+     "mae_bootstrap_95": [
+      0.02339999999999991,
+      0.09200000000000012
+     ],
+     "mape_percent": 0.3812642142134366,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 0.062400000000000296,
+     "mae_bootstrap_95": [
+      0.022400000000000374,
+      0.12000000000000048
+     ],
+     "mape_percent": 0.2695206311197038,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 1,
+   "median_reasoning_words": 344.5,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 0.30000000000001137,
+   "energy_max_ae": 9.600000000000023
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 116.95819999999999,
+     "mae_bootstrap_95": [
+      29.46652,
+      236.17185999999995
+     ],
+     "mape_percent": 16.616004799138164,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 13.650799999999998,
+     "mae_bootstrap_95": [
+      1.8285949999999997,
+      33.94607999999999
+     ],
+     "mape_percent": 16.70140275485951,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 1.8366,
+     "mae_bootstrap_95": [
+      0.1567899999999996,
+      4.165609999999999
+     ],
+     "mape_percent": 8.510599108396699,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 2.9946,
+     "mae_bootstrap_95": [
+      0.9363750000000004,
+      5.7386349999999995
+     ],
+     "mape_percent": 13.013702790729536,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 0.39999999999997726,
+   "energy_max_ae": 2201.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "baseline",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 156.8,
+     "mae_bootstrap_95": [
+      117.26,
+      202.14299999999994
+     ],
+     "mape_percent": 32.311700353720255,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 21.114,
+     "mae_bootstrap_95": [
+      16.781999999999996,
+      25.938100000000006
+     ],
+     "mape_percent": 38.78706490249945,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 8.13,
+     "mae_bootstrap_95": [
+      5.7959,
+      10.753999999999998
+     ],
+     "mape_percent": 58.204417617625694,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 8.696,
+     "mae_bootstrap_95": [
+      6.648000000000001,
+      10.874
+     ],
+     "mape_percent": 98.27354166654719,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.06,
+   "energy_median_ae": 107.0,
+   "energy_max_ae": 684.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 346.62200000000007,
+     "mae_bootstrap_95": [
+      173.02179999999996,
+      637.6533999999999
+     ],
+     "mape_percent": 61.86407847182195,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 27.198999999999998,
+     "mae_bootstrap_95": [
+      19.671284999999997,
+      36.167449999999995
+     ],
+     "mape_percent": 45.971168748749605,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 12.6988,
+     "mae_bootstrap_95": [
+      8.676590000000001,
+      17.222095
+     ],
+     "mape_percent": 75.580982337123,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 12.2096,
+     "mae_bootstrap_95": [
+      8.976154999999999,
+      15.852174999999997
+     ],
+     "mape_percent": 70.51315486652396,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 4,
+   "median_reasoning_words": 304.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 159.5,
+   "energy_max_ae": 6436.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 111.45299999999999,
+     "mae_bootstrap_95": [
+      0.2729749999999936,
+      333.59202500000004
+     ],
+     "mape_percent": 18.118249565766718,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 123.2138,
+     "mae_bootstrap_95": [
+      0.0797899999999992,
+      364.01342000000005
+     ],
+     "mape_percent": 207.47444645117116,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 67.46940000000001,
+     "mae_bootstrap_95": [
+      0.02759999999999978,
+      202.19080500000004
+     ],
+     "mape_percent": 206.04813474004033,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 52.79380000000001,
+     "mae_bootstrap_95": [
+      0.026200000000000195,
+      158.29460500000002
+     ],
+     "mape_percent": 201.42195166732378,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 348.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 0.30000000000001137,
+   "energy_max_ae": 5549.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 323.68,
+     "mae_bootstrap_95": [
+      228.0395,
+      427.50399999999996
+     ],
+     "mape_percent": 58.7329170600613,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 36.178000000000004,
+     "mae_bootstrap_95": [
+      28.375750000000004,
+      44.36289999999998
+     ],
+     "mape_percent": 63.98119222025288,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 9.88,
+     "mae_bootstrap_95": [
+      6.989950000000001,
+      13.206099999999998
+     ],
+     "mape_percent": 55.60559453749747,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 12.402000000000001,
+     "mae_bootstrap_95": [
+      8.5358,
+      17.458199999999998
+     ],
+     "mape_percent": 72.06361905277072,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 56.0,
+   "all_zero": 4,
+   "top_vector_share": 0.08,
+   "energy_median_ae": 156.0,
+   "energy_max_ae": 1395.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 288.097,
+     "mae_bootstrap_95": [
+      183.3713,
+      412.98872499999993
+     ],
+     "mape_percent": 49.076644268408565,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 32.1262,
+     "mae_bootstrap_95": [
+      23.077690000000004,
+      42.36154499999999
+     ],
+     "mape_percent": 51.25176476283129,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 16.906799999999997,
+     "mae_bootstrap_95": [
+      10.554059999999998,
+      24.820659999999997
+     ],
+     "mape_percent": 71.25921838935965,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 15.383200000000002,
+     "mae_bootstrap_95": [
+      10.2451,
+      21.602919999999997
+     ],
+     "mape_percent": 88.95501021190003,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 3,
+   "median_reasoning_words": 355.0,
+   "all_zero": 2,
+   "top_vector_share": 0.04,
+   "energy_median_ae": 198.0,
+   "energy_max_ae": 1923.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 283.99,
+     "mae_bootstrap_95": [
+      183.16975,
+      411.7043999999999
+     ],
+     "mape_percent": 79.45779736695089,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 29.862199999999998,
+     "mae_bootstrap_95": [
+      23.582785000000005,
+      36.90205999999999
+     ],
+     "mape_percent": 67.20804591144798,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 11.650399999999998,
+     "mae_bootstrap_95": [
+      8.611324999999999,
+      15.727214999999998
+     ],
+     "mape_percent": 98.70359001064915,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 16.364600000000003,
+     "mae_bootstrap_95": [
+      9.81348,
+      24.603844999999996
+     ],
+     "mape_percent": 101.06339556098307,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 138.0,
+   "energy_max_ae": 1855.0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 353.37,
+     "mae_bootstrap_95": [
+      202.0799,
+      541.1067499999999
+     ],
+     "mape_percent": 83.36005878681213,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 34.6394,
+     "mae_bootstrap_95": [
+      21.913335000000004,
+      53.18786499999999
+     ],
+     "mape_percent": 57.35070623047951,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 11.6054,
+     "mae_bootstrap_95": [
+      8.037749999999999,
+      15.433874999999997
+     ],
+     "mape_percent": 79.93392131834021,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 16.692799999999995,
+     "mae_bootstrap_95": [
+      9.446330000000001,
+      27.317629999999998
+     ],
+     "mape_percent": 137.06978582547566,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 1,
+   "median_reasoning_words": 251.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 148.9,
+   "energy_max_ae": 3457.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "baseline",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 152.7831462952035,
+     "mae_bootstrap_95": [
+      88.57308160546562,
+      239.9653922699579
+     ],
+     "mape_percent": 34.48842057297519,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 40.66851901973824,
+     "mae_bootstrap_95": [
+      13.655539933841018,
+      88.60003599680876
+     ],
+     "mape_percent": 43.16255096268339,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 7.123827753042116,
+     "mae_bootstrap_95": [
+      4.726936143160199,
+      9.89357851893629
+     ],
+     "mape_percent": 63.655232165889174,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 11.70315982568559,
+     "mae_bootstrap_95": [
+      7.073014541014796,
+      18.020464794251062
+     ],
+     "mape_percent": 88.20797416207661,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 96.916936089095,
+   "energy_max_ae": 722.21267803866
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 179.238352072762,
+     "mae_bootstrap_95": [
+      114.03873445321132,
+      259.7059825172179
+     ],
+     "mape_percent": 45.60199406555647,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 45.09851908147384,
+     "mae_bootstrap_95": [
+      16.457421345365315,
+      95.89955156967203
+     ],
+     "mape_percent": 56.314072608171536,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 11.245447540617429,
+     "mae_bootstrap_95": [
+      7.3376504653445025,
+      15.422618198513199
+     ],
+     "mape_percent": 82.01537344204019,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 13.217442973197072,
+     "mae_bootstrap_95": [
+      7.414363649934132,
+      20.326952266791906
+     ],
+     "mape_percent": 119.75455702397156,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 10,
+   "no_final_marker": 10,
+   "median_reasoning_words": 227.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 117.92925617542001,
+   "energy_max_ae": 700.71267803866
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 136.98031988365102,
+     "mae_bootstrap_95": [
+      84.06968979806061,
+      199.07813494908555
+     ],
+     "mape_percent": 34.7118911004102,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 39.219418411996045,
+     "mae_bootstrap_95": [
+      11.296612264039593,
+      88.39745323857316
+     ],
+     "mape_percent": 41.92673994198415,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 6.522724884725102,
+     "mae_bootstrap_95": [
+      4.246004927181407,
+      9.04108490494336
+     ],
+     "mape_percent": 36.99905212209457,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 7.598778589043957,
+     "mae_bootstrap_95": [
+      4.4025090145314705,
+      11.269126660701655
+     ],
+     "mape_percent": 68.29159493978929,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 2,
+   "no_final_marker": 2,
+   "median_reasoning_words": 440.5,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 89.10872351515,
+   "energy_max_ae": 513.2252768064
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 163.43632875936748,
+     "mae_bootstrap_95": [
+      102.1739363011201,
+      236.820771031713
+     ],
+     "mape_percent": 35.61690787081132,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 43.01580923938661,
+     "mae_bootstrap_95": [
+      13.252485665942794,
+      94.59092380382744
+     ],
+     "mape_percent": 45.40547751306258,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 5.418071599276306,
+     "mae_bootstrap_95": [
+      3.1711469122354,
+      8.10362112270906
+     ],
+     "mape_percent": 30.859687179963345,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 8.869416987332372,
+     "mae_bootstrap_95": [
+      5.205606148512867,
+      13.154859003987776
+     ],
+     "mape_percent": 61.43017717660096,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 115.81684430945502,
+   "energy_max_ae": 596.5252768063999
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "baseline",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 171.0640431532185,
+     "mae_bootstrap_95": [
+      105.0798659093334,
+      252.60957286699545
+     ],
+     "mape_percent": 47.82594134685548,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 39.317651810709506,
+     "mae_bootstrap_95": [
+      14.227164426437671,
+      83.69948126953736
+     ],
+     "mape_percent": 60.35577486847184,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 8.258367565078547,
+     "mae_bootstrap_95": [
+      5.1858135982369795,
+      11.672278104339762
+     ],
+     "mape_percent": 60.82330857075814,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 12.577990943890082,
+     "mae_bootstrap_95": [
+      8.143308590764978,
+      18.229651476523493
+     ],
+     "mape_percent": 172.93013537892614,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 125.57305834521998,
+   "energy_max_ae": 624.71267803866
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 170.76759597520396,
+     "mae_bootstrap_95": [
+      85.07075890663471,
+      281.650678064116
+     ],
+     "mape_percent": 35.31545895900645,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 39.87819652057978,
+     "mae_bootstrap_95": [
+      11.323991771218397,
+      87.87401424659575
+     ],
+     "mape_percent": 46.58743809071723,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 7.401651130869228,
+     "mae_bootstrap_95": [
+      4.664376684483986,
+      10.437039352820074
+     ],
+     "mape_percent": 55.981240688380524,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 12.677804351528405,
+     "mae_bootstrap_95": [
+      7.269719282099685,
+      19.57476332925279
+     ],
+     "mape_percent": 102.2151456676267,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 1,
+   "no_final_marker": 1,
+   "median_reasoning_words": 348.5,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 87.28972111979752,
+   "energy_max_ae": 836.5252768063999
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 220.307816752394,
+     "mae_bootstrap_95": [
+      142.85213975044027,
+      307.24443396308243
+     ],
+     "mape_percent": 54.12101082968449,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 48.41318502976642,
+     "mae_bootstrap_95": [
+      18.673397144075025,
+      98.73700634652434
+     ],
+     "mape_percent": 56.492482693725016,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 9.993724884725102,
+     "mae_bootstrap_95": [
+      6.640929022944511,
+      13.51409638952148
+     ],
+     "mape_percent": 53.219724858816015,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 10.819849085809457,
+     "mae_bootstrap_95": [
+      6.618622098689212,
+      15.758255034796363
+     ],
+     "mape_percent": 106.47374293822406,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 1,
+   "no_final_marker": 1,
+   "median_reasoning_words": 432.0,
+   "all_zero": 1,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 167.1432871112275,
+   "energy_max_ae": 572.39267803866
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 217.59579148984102,
+     "mae_bootstrap_95": [
+      142.35907610327052,
+      300.7405648369431
+     ],
+     "mape_percent": 74.66388561279442,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 37.60336557786921,
+     "mae_bootstrap_95": [
+      12.611477873479966,
+      81.71365084252854
+     ],
+     "mape_percent": 56.095983468990674,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 9.494765196538191,
+     "mae_bootstrap_95": [
+      6.36182621418112,
+      13.32451755935377
+     ],
+     "mape_percent": 76.59089365484911,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 14.796970065596554,
+     "mae_bootstrap_95": [
+      10.22027305468021,
+      20.523784362078853
+     ],
+     "mape_percent": 195.6069979742237,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 41.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 123.71745605597502,
+   "energy_max_ae": 652.05848775294
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 248.5853689887405,
+     "mae_bootstrap_95": [
+      155.12810195203275,
+      366.8170801967028
+     ],
+     "mape_percent": 64.74189593498795,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 52.60292520982301,
+     "mae_bootstrap_95": [
+      19.479531050744672,
+      105.38229277548747
+     ],
+     "mape_percent": 81.05500217807158,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 13.989687069735064,
+     "mae_bootstrap_95": [
+      10.047285685981947,
+      18.055543292369915
+     ],
+     "mape_percent": 108.60804693812274,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 13.73333380659028,
+     "mae_bootstrap_95": [
+      7.600638733731809,
+      21.799809431049752
+     ],
+     "mape_percent": 142.33765179143182,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 619.5,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 175.1240623587725,
+   "energy_max_ae": 1035.02174610816
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 167.86243064018402,
+     "mae_bootstrap_95": [
+      99.66924835754003,
+      260.03432073111696
+     ],
+     "mape_percent": 38.921594645475274,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 40.275269620876855,
+     "mae_bootstrap_95": [
+      10.673800673019636,
+      92.44894415714177
+     ],
+     "mape_percent": 41.06495785900472,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 6.963751305533438,
+     "mae_bootstrap_95": [
+      4.468420001712561,
+      9.678201319783614
+     ],
+     "mape_percent": 44.73923269535504,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 10.459581710121538,
+     "mae_bootstrap_95": [
+      5.27642968645665,
+      17.78936403934649
+     ],
+     "mape_percent": 73.5673413011328,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 382.5,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 106.04792501393001,
+   "energy_max_ae": 817.11267803866
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 218.2631666948755,
+     "mae_bootstrap_95": [
+      130.38034058405242,
+      318.07222834516506
+     ],
+     "mape_percent": 56.60523448377279,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 54.70029270171748,
+     "mae_bootstrap_95": [
+      24.132638179211895,
+      105.54432564145748
+     ],
+     "mape_percent": 85.02470673682356,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 8.867968172897793,
+     "mae_bootstrap_95": [
+      5.743259099777591,
+      12.26571515881391
+     ],
+     "mape_percent": 57.636368490003484,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 12.885950662026602,
+     "mae_bootstrap_95": [
+      7.521202180306695,
+      18.848889869037563
+     ],
+     "mape_percent": 139.05697101360232,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 118.68795562800247,
+   "energy_max_ae": 775.02174610816
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "n_expected": 20,
+   "n_valid": 20,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 198.78296149754198,
+     "mae_bootstrap_95": [
+      136.1739884777693,
+      269.32698051389383
+     ],
+     "mape_percent": 60.64758046145615,
+     "n": 20,
+     "mape_n": 20
+    },
+    "carb_g": {
+     "mae": 53.55554833668227,
+     "mae_bootstrap_95": [
+      22.97679211496634,
+      102.93864816294156
+     ],
+     "mape_percent": 98.49464171609873,
+     "n": 20,
+     "mape_n": 20
+    },
+    "protein_g": {
+     "mae": 13.467967518959572,
+     "mae_bootstrap_95": [
+      9.506710236304187,
+      17.5232221706931
+     ],
+     "mape_percent": 114.14861300745524,
+     "n": 20,
+     "mape_n": 20
+    },
+    "fat_g": {
+     "mae": 20.22281167876111,
+     "mae_bootstrap_95": [
+      9.47542733813368,
+      34.84853555429729
+     ],
+     "mape_percent": 236.22048757320854,
+     "n": 20,
+     "mape_n": 20
+    }
+   },
+   "n": 20,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 285.5,
+   "all_zero": 0,
+   "top_vector_share": 0.05,
+   "energy_median_ae": 135.96939696985004,
+   "energy_max_ae": 536.11423336484
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "baseline",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 176.1776,
+     "mae_bootstrap_95": [
+      107.87459999999999,
+      282.6567
+     ],
+     "mape_percent": 33.36930577278305,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 29.7838,
+     "mae_bootstrap_95": [
+      15.264915000000002,
+      53.26161999999997
+     ],
+     "mape_percent": 46.16982754288369,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 12.671,
+     "mae_bootstrap_95": [
+      7.902940000000001,
+      18.532074999999995
+     ],
+     "mape_percent": 57.61341174187045,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 10.738,
+     "mae_bootstrap_95": [
+      8.013565,
+      13.637655000000002
+     ],
+     "mape_percent": 64.46472561071968,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 130.7,
+   "energy_max_ae": 2401.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 156.33700000000002,
+     "mae_bootstrap_95": [
+      121.04922499999999,
+      194.56134999999998
+     ],
+     "mape_percent": 30.090507435284106,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 25.896600000000003,
+     "mae_bootstrap_95": [
+      20.50578,
+      31.784955
+     ],
+     "mape_percent": 44.05833846303683,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 8.688600000000001,
+     "mae_bootstrap_95": [
+      6.46177,
+      11.078999999999999
+     ],
+     "mape_percent": 43.44856381289678,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 10.2088,
+     "mae_bootstrap_95": [
+      7.95339,
+      12.715439999999997
+     ],
+     "mape_percent": 59.46398146491061,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 33,
+   "no_final_marker": 33,
+   "median_reasoning_words": 139.0,
+   "all_zero": 0,
+   "top_vector_share": 0.04,
+   "energy_median_ae": 132.2,
+   "energy_max_ae": 560.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 1.1509999999999974,
+     "mae_bootstrap_95": [
+      0.2609999999999974,
+      2.882999999999993
+     ],
+     "mape_percent": 0.2244766698673833,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 0.0789999999999996,
+     "mae_bootstrap_95": [
+      0.021000000000000543,
+      0.1899999999999996
+     ],
+     "mape_percent": 0.11109741109999521,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 0.2539999999999996,
+     "mae_bootstrap_95": [
+      0.020799999999999416,
+      0.7167999999999997
+     ],
+     "mape_percent": 1.49737176728716,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 2.2124,
+     "mae_bootstrap_95": [
+      0.02319999999999994,
+      6.558805000000001
+     ],
+     "mape_percent": 10.656704175492088,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 342.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 0.29999999999998295,
+   "energy_max_ae": 42.799999999999955
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 7.168999999999999,
+     "mae_bootstrap_95": [
+      1.9099999999999948,
+      14.057174999999999
+     ],
+     "mape_percent": 1.5689398970081212,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 1.5722000000000003,
+     "mae_bootstrap_95": [
+      0.33139500000000016,
+      3.61701
+     ],
+     "mape_percent": 3.0800293453125955,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 0.4653999999999997,
+     "mae_bootstrap_95": [
+      0.11119999999999981,
+      0.9800149999999993
+     ],
+     "mape_percent": 2.8754690078373204,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 0.5,
+     "mae_bootstrap_95": [
+      0.18518500000000027,
+      0.8960099999999998
+     ],
+     "mape_percent": 5.192205516027339,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 0.32500000000000284,
+   "energy_max_ae": 99.80000000000001
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "baseline",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 125.26,
+     "mae_bootstrap_95": [
+      96.8795,
+      157.42099999999996
+     ],
+     "mape_percent": 28.129837454636263,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 22.667999999999996,
+     "mae_bootstrap_95": [
+      17.46,
+      28.3201
+     ],
+     "mape_percent": 52.93679150850399,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 7.537999999999999,
+     "mae_bootstrap_95": [
+      5.4719500000000005,
+      9.826049999999999
+     ],
+     "mape_percent": 49.805998327875876,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 10.232,
+     "mae_bootstrap_95": [
+      7.93595,
+      12.732050000000001
+     ],
+     "mape_percent": 61.48406660038323,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.04,
+   "energy_median_ae": 103.0,
+   "energy_max_ae": 534.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 111.544,
+     "mae_bootstrap_95": [
+      80.34315000000001,
+      147.36794999999995
+     ],
+     "mape_percent": 22.747306617753157,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 19.487000000000002,
+     "mae_bootstrap_95": [
+      13.445900000000002,
+      26.080025
+     ],
+     "mape_percent": 35.040519035134835,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 12.033199999999999,
+     "mae_bootstrap_95": [
+      7.81738,
+      16.686584999999997
+     ],
+     "mape_percent": 57.91703008981035,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 11.765,
+     "mae_bootstrap_95": [
+      8.220775,
+      15.766285
+     ],
+     "mape_percent": 92.64173026528701,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 2,
+   "no_final_marker": 2,
+   "median_reasoning_words": 273.5,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 65.25,
+   "energy_max_ae": 708.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 3.9419999999999984,
+     "mae_bootstrap_95": [
+      0.2620000000000022,
+      11.261999999999993
+     ],
+     "mape_percent": 1.8669149942046914,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 0.018400000000000104,
+     "mae_bootstrap_95": [
+      0.010600000000000165,
+      0.028605000000001428
+     ],
+     "mape_percent": 0.03306134585399548,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 0.017999999999999693,
+     "mae_bootstrap_95": [
+      0.011999999999999456,
+      0.0251999999999996
+     ],
+     "mape_percent": 0.1833200336741237,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 0.03819999999999997,
+     "mae_bootstrap_95": [
+      0.013599999999999852,
+      0.08259999999999995
+     ],
+     "mape_percent": 0.14214731891191743,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 349.5,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 0.30000000000001137,
+   "energy_max_ae": 182.7
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 202.52,
+     "mae_bootstrap_95": [
+      141.1375,
+      272.6835
+     ],
+     "mape_percent": 39.12841960565269,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 17.855999999999998,
+     "mae_bootstrap_95": [
+      13.099900000000002,
+      23.1521
+     ],
+     "mape_percent": 30.084870633668093,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 7.408,
+     "mae_bootstrap_95": [
+      5.376,
+      9.6441
+     ],
+     "mape_percent": 39.96149719547171,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 9.304,
+     "mae_bootstrap_95": [
+      7.0779,
+      11.636
+     ],
+     "mape_percent": 67.07386419304498,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 46.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 108.0,
+   "energy_max_ae": 1053.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 142.9044,
+     "mae_bootstrap_95": [
+      106.30256,
+      181.91846
+     ],
+     "mape_percent": 26.286750579756,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 27.607599999999998,
+     "mae_bootstrap_95": [
+      16.940575,
+      41.42696499999999
+     ],
+     "mape_percent": 43.845495153893026,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 8.0142,
+     "mae_bootstrap_95": [
+      5.771185,
+      10.361005
+     ],
+     "mape_percent": 38.57123180483442,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 10.329399999999998,
+     "mae_bootstrap_95": [
+      7.440190000000001,
+      13.497629999999997
+     ],
+     "mape_percent": 60.365994088105424,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 1,
+   "no_final_marker": 1,
+   "median_reasoning_words": 309.5,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 110.1,
+   "energy_max_ae": 553.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 182.09799999999998,
+     "mae_bootstrap_95": [
+      142.1491,
+      223.83005
+     ],
+     "mape_percent": 37.4589540123411,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 22.090599999999995,
+     "mae_bootstrap_95": [
+      18.286139999999996,
+      26.052825000000002
+     ],
+     "mape_percent": 39.95973710831178,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 9.3942,
+     "mae_bootstrap_95": [
+      7.2925,
+      11.68441
+     ],
+     "mape_percent": 53.65523020635136,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 12.556600000000001,
+     "mae_bootstrap_95": [
+      9.700380000000001,
+      15.716249999999999
+     ],
+     "mape_percent": 70.4761228951531,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 0.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 140.0,
+   "energy_max_ae": 485.0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "n_expected": 50,
+   "n_valid": 50,
+   "coverage": 1.0,
+   "metrics": {
+    "energy_kcal": {
+     "mae": 119.62,
+     "mae_bootstrap_95": [
+      94.039,
+      146.0605
+     ],
+     "mape_percent": 25.080006798924416,
+     "n": 50,
+     "mape_n": 50
+    },
+    "carb_g": {
+     "mae": 39.033,
+     "mae_bootstrap_95": [
+      17.49995,
+      75.032125
+     ],
+     "mape_percent": 61.97079536809626,
+     "n": 50,
+     "mape_n": 50
+    },
+    "protein_g": {
+     "mae": 21.4,
+     "mae_bootstrap_95": [
+      8.385950000000001,
+      42.641449999999985
+     ],
+     "mape_percent": 83.35459589559112,
+     "n": 50,
+     "mape_n": 50
+    },
+    "fat_g": {
+     "mae": 9.1504,
+     "mae_bootstrap_95": [
+      7.008780000000001,
+      11.51645
+     ],
+     "mape_percent": 71.4684231202109,
+     "n": 50,
+     "mape_n": 50
+    }
+   },
+   "n": 50,
+   "cap_hits": 0,
+   "no_final_marker": 0,
+   "median_reasoning_words": 238.0,
+   "all_zero": 0,
+   "top_vector_share": 0.02,
+   "energy_median_ae": 93.0,
+   "energy_max_ae": 336.0
+  }
+ ],
+ "paired": [
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "baseline",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 320.13817816014955,
+   "b_mae": 198.09085158065054,
+   "delta": 122.04732657949894,
+   "ci": [
+    40.50874806076975,
+    203.47595949043296
+   ],
+   "better": 6,
+   "worse": 14
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 243.0581852981035,
+   "b_mae": 320.13817816014955,
+   "delta": -77.07999286204598,
+   "ci": [
+    -239.7807771438012,
+    160.93496428209514
+   ],
+   "better": 16,
+   "worse": 4
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 243.0581852981035,
+   "b_mae": 198.09085158065054,
+   "delta": 44.96733371745294,
+   "ci": [
+    -82.94554066188738,
+    238.84253954186934
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 48.37672302315764,
+   "b_mae": 57.860779819620554,
+   "delta": -9.484056796462914,
+   "ci": [
+    -24.19470387187461,
+    8.28193913136208
+   ],
+   "better": 13,
+   "worse": 7
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 10.589724014189553,
+   "b_mae": 13.148080757520308,
+   "delta": -2.558356743330755,
+   "ci": [
+    -9.714711280258534,
+    7.427503395658825
+   ],
+   "better": 15,
+   "worse": 5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 10.893992565027139,
+   "b_mae": 13.324197720500342,
+   "delta": -2.430205155473202,
+   "ci": [
+    -7.328681310161594,
+    2.617940964195994
+   ],
+   "better": 15,
+   "worse": 5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 187.43146374666748,
+   "b_mae": 320.13817816014955,
+   "delta": -132.706714413482,
+   "ci": [
+    -222.2216662349729,
+    -40.588005528184766
+   ],
+   "better": 16,
+   "worse": 4
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 187.43146374666748,
+   "b_mae": 198.09085158065054,
+   "delta": -10.659387833983065,
+   "ci": [
+    -85.79653874845964,
+    65.90274254505469
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 45.65331275897119,
+   "b_mae": 57.860779819620554,
+   "delta": -12.207467060649353,
+   "ci": [
+    -23.09002330420553,
+    -1.5141153602528954
+   ],
+   "better": 15,
+   "worse": 5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 8.252703256274089,
+   "b_mae": 13.148080757520308,
+   "delta": -4.8953775012462195,
+   "ci": [
+    -9.624352276207203,
+    -0.4930040004843082
+   ],
+   "better": 13,
+   "worse": 7
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 9.332714653970758,
+   "b_mae": 13.324197720500342,
+   "delta": -3.9914830665295824,
+   "ci": [
+    -8.716480919776187,
+    0.06443795304665315
+   ],
+   "better": 16,
+   "worse": 4
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 171.7354781971075,
+   "b_mae": 320.13817816014955,
+   "delta": -148.40269996304198,
+   "ci": [
+    -220.59580476674816,
+    -74.95745119640227
+   ],
+   "better": 17,
+   "worse": 3
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 171.7354781971075,
+   "b_mae": 198.09085158065054,
+   "delta": -26.355373383543064,
+   "ci": [
+    -88.99428865468462,
+    36.15692502105117
+   ],
+   "better": 12,
+   "worse": 8
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 45.20291675001333,
+   "b_mae": 57.860779819620554,
+   "delta": -12.657863069607219,
+   "ci": [
+    -23.85193410316018,
+    -1.5531305487671625
+   ],
+   "better": 14,
+   "worse": 6
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 5.83636473724235,
+   "b_mae": 13.148080757520308,
+   "delta": -7.3117160202779585,
+   "ci": [
+    -12.305856928365358,
+    -2.7007083412403756
+   ],
+   "better": 16,
+   "worse": 4
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 7.823495728489152,
+   "b_mae": 13.324197720500342,
+   "delta": -5.50070199201119,
+   "ci": [
+    -10.058880458488511,
+    -1.6502775938527199
+   ],
+   "better": 15,
+   "worse": 5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "baseline",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 177.67490153932746,
+   "b_mae": 198.09085158065054,
+   "delta": -20.415950041323068,
+   "ci": [
+    -66.49960707925256,
+    27.965282217992193
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 468.8961055060055,
+   "b_mae": 177.67490153932746,
+   "delta": 291.221203966678,
+   "ci": [
+    -20.9947840712477,
+    864.1242745394499
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 468.8961055060055,
+   "b_mae": 198.09085158065054,
+   "delta": 270.805253925355,
+   "ci": [
+    -59.29158095060069,
+    861.4517749292611
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 42.3012049133147,
+   "b_mae": 40.922052110974626,
+   "delta": 1.379152802340077,
+   "ci": [
+    -4.589615737434462,
+    7.73853392272632
+   ],
+   "better": 9,
+   "worse": 10
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 7.988958371144707,
+   "b_mae": 6.497063042559697,
+   "delta": 1.49189532858501,
+   "ci": [
+    -1.3888302369698884,
+    4.476816961839581
+   ],
+   "better": 8,
+   "worse": 12
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 13.127356012597811,
+   "b_mae": 10.407005343590114,
+   "delta": 2.7203506690076993,
+   "ci": [
+    -0.40925244021233753,
+    6.268681102460655
+   ],
+   "better": 8,
+   "worse": 12
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 239.953356404842,
+   "b_mae": 177.67490153932746,
+   "delta": 62.278454865514526,
+   "ci": [
+    -15.482430039384505,
+    166.53462854509462
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 239.953356404842,
+   "b_mae": 198.09085158065054,
+   "delta": 41.86250482419145,
+   "ci": [
+    -48.67025178752197,
+    151.0661418519838
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 49.59713342934889,
+   "b_mae": 40.922052110974626,
+   "delta": 8.675081318374268,
+   "ci": [
+    0.2602246564492361,
+    17.46629688436323
+   ],
+   "better": 7,
+   "worse": 13
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 9.931198194651882,
+   "b_mae": 6.497063042559697,
+   "delta": 3.4341351520921863,
+   "ci": [
+    -2.282388328404343,
+    10.670716896141606
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 13.816766988362636,
+   "b_mae": 10.407005343590114,
+   "delta": 3.4097616447725208,
+   "ci": [
+    -2.50977865090708,
+    11.884161579393737
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 189.021818942111,
+   "b_mae": 177.67490153932746,
+   "delta": 11.346917402783522,
+   "ci": [
+    -89.54687580956623,
+    117.11147325224258
+   ],
+   "better": 11,
+   "worse": 8
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 189.021818942111,
+   "b_mae": 198.09085158065054,
+   "delta": -9.069032638539548,
+   "ci": [
+    -110.00232575308618,
+    92.96123962783153
+   ],
+   "better": 12,
+   "worse": 8
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 40.30712272934896,
+   "b_mae": 40.922052110974626,
+   "delta": -0.6149293816256634,
+   "ci": [
+    -5.17348241830406,
+    3.711933248178492
+   ],
+   "better": 9,
+   "worse": 10
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 7.4951421123291055,
+   "b_mae": 6.497063042559697,
+   "delta": 0.9980790697694104,
+   "ci": [
+    -1.9125008298377626,
+    3.6746400370808745
+   ],
+   "better": 6,
+   "worse": 12
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 10.15121548329732,
+   "b_mae": 10.407005343590114,
+   "delta": -0.25578986029279205,
+   "ci": [
+    -3.1503957574390484,
+    2.9537971473698796
+   ],
+   "better": 11,
+   "worse": 8
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 158.9028773576445,
+   "b_mae": 177.67490153932746,
+   "delta": -18.772024181682987,
+   "ci": [
+    -62.62174733369939,
+    27.03174819474476
+   ],
+   "better": 11,
+   "worse": 5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 158.9028773576445,
+   "b_mae": 198.09085158065054,
+   "delta": -39.187974223006066,
+   "ci": [
+    -86.30930169189608,
+    7.845391485164624
+   ],
+   "better": 12,
+   "worse": 8
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 42.412773057622616,
+   "b_mae": 40.922052110974626,
+   "delta": 1.4907209466479898,
+   "ci": [
+    -5.000235726942865,
+    7.548742134733542
+   ],
+   "better": 8,
+   "worse": 11
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 9.177704357004737,
+   "b_mae": 6.497063042559697,
+   "delta": 2.6806413144450394,
+   "ci": [
+    0.4853452917297649,
+    5.084046459139151
+   ],
+   "better": 5,
+   "worse": 11
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 9.24485225722591,
+   "b_mae": 10.407005343590114,
+   "delta": -1.1621530863642042,
+   "ci": [
+    -3.7025721360431882,
+    1.503170056088961
+   ],
+   "better": 11,
+   "worse": 6
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 250.42035839151148,
+   "b_mae": 177.67490153932746,
+   "delta": 72.74545685218402,
+   "ci": [
+    7.247355438692336,
+    138.7488628903523
+   ],
+   "better": 7,
+   "worse": 13
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 250.42035839151148,
+   "b_mae": 198.09085158065054,
+   "delta": 52.329506810860934,
+   "ci": [
+    -26.74509067077834,
+    129.50339857940975
+   ],
+   "better": 7,
+   "worse": 13
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 53.88544521936399,
+   "b_mae": 40.922052110974626,
+   "delta": 12.963393108389363,
+   "ci": [
+    5.9695343594122505,
+    20.922466614740713
+   ],
+   "better": 3,
+   "worse": 16
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 9.803594410155387,
+   "b_mae": 6.497063042559697,
+   "delta": 3.306531367595693,
+   "ci": [
+    -0.7762730594703574,
+    7.513554092392374
+   ],
+   "better": 8,
+   "worse": 11
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 15.381564443760272,
+   "b_mae": 10.407005343590114,
+   "delta": 4.974559100170156,
+   "ci": [
+    1.269348100286995,
+    8.541824579885535
+   ],
+   "better": 6,
+   "worse": 13
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 202.50905101597752,
+   "b_mae": 177.67490153932746,
+   "delta": 24.83414947665002,
+   "ci": [
+    -28.608828967497516,
+    80.42155311399321
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 202.50905101597752,
+   "b_mae": 198.09085158065054,
+   "delta": 4.418199435326946,
+   "ci": [
+    -66.83354220177044,
+    76.48050423710707
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 49.25131830689301,
+   "b_mae": 40.922052110974626,
+   "delta": 8.32926619591839,
+   "ci": [
+    2.197243531092558,
+    14.673201834997508
+   ],
+   "better": 5,
+   "worse": 15
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 10.644400577363403,
+   "b_mae": 6.497063042559697,
+   "delta": 4.147337534803706,
+   "ci": [
+    0.678271228722125,
+    7.762488259684242
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 10.5936682565729,
+   "b_mae": 10.407005343590114,
+   "delta": 0.1866629129827862,
+   "ci": [
+    -2.8088285349035473,
+    3.1292649216121897
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 223.29992976355652,
+   "b_mae": 177.67490153932746,
+   "delta": 45.625028224229006,
+   "ci": [
+    0.13882464766035255,
+    90.06612369131732
+   ],
+   "better": 5,
+   "worse": 13
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 223.29992976355652,
+   "b_mae": 198.09085158065054,
+   "delta": 25.209078182905934,
+   "ci": [
+    -27.836788507617086,
+    78.47325449486966
+   ],
+   "better": 7,
+   "worse": 13
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 49.88098162670612,
+   "b_mae": 40.922052110974626,
+   "delta": 8.95892951573149,
+   "ci": [
+    3.022102690331054,
+    14.937216721526788
+   ],
+   "better": 4,
+   "worse": 15
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 9.984761213805012,
+   "b_mae": 6.497063042559697,
+   "delta": 3.4876981712453143,
+   "ci": [
+    -1.1020644452260349,
+    9.007945793796665
+   ],
+   "better": 8,
+   "worse": 12
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 12.43600476402696,
+   "b_mae": 10.407005343590114,
+   "delta": 2.028999420436847,
+   "ci": [
+    -1.433823411497614,
+    5.66494293273848
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "baseline",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 214.57480000000004,
+   "b_mae": 177.12326530612245,
+   "delta": 37.45153469387754,
+   "ci": [
+    -24.88671836734694,
+    102.42299999999999
+   ],
+   "better": 24,
+   "worse": 26
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 177.3464,
+   "b_mae": 214.57480000000004,
+   "delta": -37.2284,
+   "ci": [
+    -87.6909,
+    12.287139999999985
+   ],
+   "better": 22,
+   "worse": 17
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 177.3464,
+   "b_mae": 177.12326530612245,
+   "delta": 0.22313469387754822,
+   "ci": [
+    -59.76228102040816,
+    62.94493040816323
+   ],
+   "better": 25,
+   "worse": 25
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 25.8964,
+   "b_mae": 28.3444,
+   "delta": -2.448,
+   "ci": [
+    -10.563374999999995,
+    5.482209999999995
+   ],
+   "better": 24,
+   "worse": 19
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 10.0846,
+   "b_mae": 12.7372,
+   "delta": -2.6526000000000005,
+   "ci": [
+    -5.5130300000000005,
+    0.4509949999999974
+   ],
+   "better": 28,
+   "worse": 15
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 11.218599999999999,
+   "b_mae": 13.9502,
+   "delta": -2.7316000000000003,
+   "ci": [
+    -5.36183,
+    -0.21272500000000086
+   ],
+   "better": 25,
+   "worse": 22
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.594999999999996,
+   "b_mae": 214.57480000000004,
+   "delta": -213.97980000000004,
+   "ci": [
+    -267.6332249999999,
+    -164.12595000000005
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 0.594999999999996,
+   "b_mae": 177.12326530612245,
+   "delta": -176.52826530612245,
+   "ci": [
+    -212.60861938775508,
+    -141.763981122449
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.11599999999999977,
+   "b_mae": 28.3444,
+   "delta": -28.2284,
+   "ci": [
+    -36.79757500000001,
+    -20.683350000000004
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.048599999999999886,
+   "b_mae": 12.7372,
+   "delta": -12.688600000000001,
+   "ci": [
+    -16.700845,
+    -9.016984999999998
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.062400000000000296,
+   "b_mae": 13.9502,
+   "delta": -13.8878,
+   "ci": [
+    -17.84725,
+    -10.323345
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 116.95819999999999,
+   "b_mae": 214.57480000000004,
+   "delta": -97.6166,
+   "ci": [
+    -198.00254500000003,
+    32.36344999999994
+   ],
+   "better": 44,
+   "worse": 6
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 116.95819999999999,
+   "b_mae": 177.12326530612245,
+   "delta": -60.16506530612245,
+   "ci": [
+    -144.6844920408163,
+    52.087567551020385
+   ],
+   "better": 43,
+   "worse": 7
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 13.650799999999998,
+   "b_mae": 28.3444,
+   "delta": -14.693599999999998,
+   "ci": [
+    -30.979255000000006,
+    8.373419999999996
+   ],
+   "better": 44,
+   "worse": 6
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 1.8366,
+   "b_mae": 12.7372,
+   "delta": -10.900599999999999,
+   "ci": [
+    -15.141019999999996,
+    -6.877165000000001
+   ],
+   "better": 48,
+   "worse": 2
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 2.9946,
+   "b_mae": 13.9502,
+   "delta": -10.955599999999997,
+   "ci": [
+    -15.685480000000002,
+    -6.260929999999999
+   ],
+   "better": 45,
+   "worse": 5
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "baseline",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 156.8,
+   "b_mae": 177.12326530612245,
+   "delta": -20.32326530612245,
+   "ci": [
+    -75.39255102040816,
+    39.304581632653
+   ],
+   "better": 33,
+   "worse": 17
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 346.62200000000007,
+   "b_mae": 156.8,
+   "delta": 189.82199999999997,
+   "ci": [
+    10.383299999999997,
+    481.2965499999999
+   ],
+   "better": 23,
+   "worse": 26
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 346.62200000000007,
+   "b_mae": 177.12326530612245,
+   "delta": 169.49873469387757,
+   "ci": [
+    -11.056616326530612,
+    461.56909897959184
+   ],
+   "better": 25,
+   "worse": 25
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 27.198999999999998,
+   "b_mae": 21.114,
+   "delta": 6.085000000000001,
+   "ci": [
+    -2.67487,
+    16.01923499999999
+   ],
+   "better": 25,
+   "worse": 25
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 12.6988,
+   "b_mae": 8.13,
+   "delta": 4.5687999999999995,
+   "ci": [
+    0.05149500000000084,
+    9.307369999999997
+   ],
+   "better": 20,
+   "worse": 28
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 12.2096,
+   "b_mae": 8.696,
+   "delta": 3.5136000000000007,
+   "ci": [
+    0.27296500000000035,
+    7.104409999999997
+   ],
+   "better": 22,
+   "worse": 27
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 111.45299999999999,
+   "b_mae": 156.8,
+   "delta": -45.34700000000002,
+   "ci": [
+    -182.7604,
+    192.06977499999994
+   ],
+   "better": 49,
+   "worse": 1
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 111.45299999999999,
+   "b_mae": 177.12326530612245,
+   "delta": -65.67026530612246,
+   "ci": [
+    -204.75029387755097,
+    180.08384999999984
+   ],
+   "better": 49,
+   "worse": 1
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 123.2138,
+   "b_mae": 21.114,
+   "delta": 102.09980000000002,
+   "ci": [
+    -22.439944999999998,
+    343.6381599999999
+   ],
+   "better": 48,
+   "worse": 2
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 67.46940000000001,
+   "b_mae": 8.13,
+   "delta": 59.339400000000005,
+   "ci": [
+    -9.93421,
+    195.44578
+   ],
+   "better": 48,
+   "worse": 2
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 52.79380000000001,
+   "b_mae": 8.696,
+   "delta": 44.0978,
+   "ci": [
+    -9.94501,
+    150.04843000000002
+   ],
+   "better": 49,
+   "worse": 1
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 323.68,
+   "b_mae": 156.8,
+   "delta": 166.88,
+   "ci": [
+    67.8585,
+    280.5805
+   ],
+   "better": 21,
+   "worse": 26
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 323.68,
+   "b_mae": 177.12326530612245,
+   "delta": 146.55673469387756,
+   "ci": [
+    38.859836734693886,
+    262.5620306122448
+   ],
+   "better": 24,
+   "worse": 26
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 36.178000000000004,
+   "b_mae": 21.114,
+   "delta": 15.063999999999998,
+   "ci": [
+    6.6539,
+    23.523999999999997
+   ],
+   "better": 16,
+   "worse": 33
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 9.88,
+   "b_mae": 8.13,
+   "delta": 1.75,
+   "ci": [
+    -1.1260500000000002,
+    4.734049999999999
+   ],
+   "better": 24,
+   "worse": 22
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 12.402000000000001,
+   "b_mae": 8.696,
+   "delta": 3.7060000000000004,
+   "ci": [
+    -0.43809999999999977,
+    8.976349999999996
+   ],
+   "better": 18,
+   "worse": 28
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 288.097,
+   "b_mae": 156.8,
+   "delta": 131.297,
+   "ci": [
+    30.88985,
+    249.78877499999996
+   ],
+   "better": 23,
+   "worse": 27
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 288.097,
+   "b_mae": 177.12326530612245,
+   "delta": 110.97373469387756,
+   "ci": [
+    8.051866836734698,
+    228.24366632653062
+   ],
+   "better": 23,
+   "worse": 27
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 32.1262,
+   "b_mae": 21.114,
+   "delta": 11.0122,
+   "ci": [
+    2.506664999999999,
+    20.67658999999999
+   ],
+   "better": 22,
+   "worse": 27
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 16.906799999999997,
+   "b_mae": 8.13,
+   "delta": 8.776800000000001,
+   "ci": [
+    3.1562950000000005,
+    15.746039999999997
+   ],
+   "better": 18,
+   "worse": 31
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 15.383200000000002,
+   "b_mae": 8.696,
+   "delta": 6.687200000000001,
+   "ci": [
+    1.6093549999999999,
+    12.411544999999998
+   ],
+   "better": 17,
+   "worse": 33
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 283.99,
+   "b_mae": 156.8,
+   "delta": 127.19,
+   "ci": [
+    11.1057,
+    261.92879999999997
+   ],
+   "better": 18,
+   "worse": 32
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 283.99,
+   "b_mae": 177.12326530612245,
+   "delta": 106.86673469387755,
+   "ci": [
+    9.103095918367337,
+    225.16683265306125
+   ],
+   "better": 20,
+   "worse": 30
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 29.862199999999998,
+   "b_mae": 21.114,
+   "delta": 8.748199999999999,
+   "ci": [
+    0.3800899999999988,
+    17.582129999999992
+   ],
+   "better": 16,
+   "worse": 34
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 11.650399999999998,
+   "b_mae": 8.13,
+   "delta": 3.5204000000000004,
+   "ci": [
+    -0.3079999999999994,
+    8.217699999999997
+   ],
+   "better": 18,
+   "worse": 32
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 16.364600000000003,
+   "b_mae": 8.696,
+   "delta": 7.668600000000001,
+   "ci": [
+    1.01591,
+    15.720274999999999
+   ],
+   "better": 21,
+   "worse": 29
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 353.37,
+   "b_mae": 156.8,
+   "delta": 196.57,
+   "ci": [
+    36.9212,
+    395.5331499999999
+   ],
+   "better": 24,
+   "worse": 26
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 353.37,
+   "b_mae": 177.12326530612245,
+   "delta": 176.24673469387756,
+   "ci": [
+    22.835957142857144,
+    369.95688469387727
+   ],
+   "better": 24,
+   "worse": 26
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 34.6394,
+   "b_mae": 21.114,
+   "delta": 13.525400000000001,
+   "ci": [
+    0.5752150000000005,
+    31.785579999999985
+   ],
+   "better": 25,
+   "worse": 24
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 11.6054,
+   "b_mae": 8.13,
+   "delta": 3.4754,
+   "ci": [
+    -0.12167000000000018,
+    7.341334999999998
+   ],
+   "better": 16,
+   "worse": 33
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 16.692799999999995,
+   "b_mae": 8.696,
+   "delta": 7.996799999999999,
+   "ci": [
+    0.5503849999999998,
+    19.38501499999999
+   ],
+   "better": 20,
+   "worse": 28
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "baseline",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 152.7831462952035,
+   "b_mae": 198.09085158065054,
+   "delta": -45.30770528544706,
+   "ci": [
+    -102.73543056957195,
+    15.03280951013827
+   ],
+   "better": 12,
+   "worse": 8
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 179.238352072762,
+   "b_mae": 152.7831462952035,
+   "delta": 26.455205777558508,
+   "ci": [
+    -23.34856747488228,
+    78.24473537040157
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 179.238352072762,
+   "b_mae": 198.09085158065054,
+   "delta": -18.852499507888545,
+   "ci": [
+    -72.36998824609131,
+    38.355825400046044
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 45.09851908147384,
+   "b_mae": 40.66851901973824,
+   "delta": 4.430000061735594,
+   "ci": [
+    -1.9895194394820999,
+    10.900280367801198
+   ],
+   "better": 6,
+   "worse": 13
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 11.245447540617429,
+   "b_mae": 7.123827753042116,
+   "delta": 4.121619787575311,
+   "ci": [
+    0.06513620728627491,
+    8.502487069577187
+   ],
+   "better": 7,
+   "worse": 12
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 13.217442973197072,
+   "b_mae": 11.70315982568559,
+   "delta": 1.5142831475114806,
+   "ci": [
+    -2.2214050230020357,
+    5.020578723720899
+   ],
+   "better": 6,
+   "worse": 14
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 136.98031988365102,
+   "b_mae": 152.7831462952035,
+   "delta": -15.802826411552507,
+   "ci": [
+    -87.48569659126734,
+    50.99540485827984
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 136.98031988365102,
+   "b_mae": 198.09085158065054,
+   "delta": -61.110531696999566,
+   "ci": [
+    -117.07272181654757,
+    -8.013924908344984
+   ],
+   "better": 14,
+   "worse": 6
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 39.219418411996045,
+   "b_mae": 40.66851901973824,
+   "delta": -1.4491006077422015,
+   "ci": [
+    -8.435881692163564,
+    5.301841959978331
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 6.522724884725102,
+   "b_mae": 7.123827753042116,
+   "delta": -0.6011028683170145,
+   "ci": [
+    -4.205620642830106,
+    2.938433440332669
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 7.598778589043957,
+   "b_mae": 11.70315982568559,
+   "delta": -4.104381236641634,
+   "ci": [
+    -8.851785888817863,
+    -0.1845013893673883
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 163.43632875936748,
+   "b_mae": 152.7831462952035,
+   "delta": 10.653182464163999,
+   "ci": [
+    -46.46184717964479,
+    71.71029353086284
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 163.43632875936748,
+   "b_mae": 198.09085158065054,
+   "delta": -34.65452282128306,
+   "ci": [
+    -94.24432785763042,
+    21.787193595016607
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 43.01580923938661,
+   "b_mae": 40.66851901973824,
+   "delta": 2.3472902196483707,
+   "ci": [
+    -3.944077804992822,
+    9.293780988166741
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 5.418071599276306,
+   "b_mae": 7.123827753042116,
+   "delta": -1.7057561537658104,
+   "ci": [
+    -5.318517503547918,
+    1.7064887758887042
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 8.869416987332372,
+   "b_mae": 11.70315982568559,
+   "delta": -2.83374283835322,
+   "ci": [
+    -6.518450157076092,
+    0.39660756408482256
+   ],
+   "better": 12,
+   "worse": 8
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "baseline",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 171.0640431532185,
+   "b_mae": 198.09085158065054,
+   "delta": -27.02680842743207,
+   "ci": [
+    -57.22956505545187,
+    3.8664608478305738
+   ],
+   "better": 13,
+   "worse": 7
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 170.76759597520396,
+   "b_mae": 171.0640431532185,
+   "delta": -0.2964471780144947,
+   "ci": [
+    -56.20086217859598,
+    61.58582892593146
+   ],
+   "better": 12,
+   "worse": 8
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 170.76759597520396,
+   "b_mae": 198.09085158065054,
+   "delta": -27.32325560544657,
+   "ci": [
+    -88.913992639694,
+    37.51037334489063
+   ],
+   "better": 12,
+   "worse": 8
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 39.87819652057978,
+   "b_mae": 39.317651810709506,
+   "delta": 0.5605447098702697,
+   "ci": [
+    -7.590384965597525,
+    8.80166300076085
+   ],
+   "better": 13,
+   "worse": 7
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 7.401651130869228,
+   "b_mae": 8.258367565078547,
+   "delta": -0.8567164342093191,
+   "ci": [
+    -3.154256840989984,
+    1.3636695212232333
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 12.677804351528405,
+   "b_mae": 12.577990943890082,
+   "delta": 0.09981340763832244,
+   "ci": [
+    -2.943814786532585,
+    3.2345630613375373
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 220.307816752394,
+   "b_mae": 171.0640431532185,
+   "delta": 49.24377359917552,
+   "ci": [
+    -18.50935176240834,
+    122.05515121122863
+   ],
+   "better": 8,
+   "worse": 12
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 220.307816752394,
+   "b_mae": 198.09085158065054,
+   "delta": 22.216965171743446,
+   "ci": [
+    -49.60449828846982,
+    100.35821261958385
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 48.41318502976642,
+   "b_mae": 39.317651810709506,
+   "delta": 9.095533219056914,
+   "ci": [
+    -1.2443339578088983,
+    20.560581426586648
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 9.993724884725102,
+   "b_mae": 8.258367565078547,
+   "delta": 1.7353573196465555,
+   "ci": [
+    -2.7183451895796145,
+    6.162909977687953
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 10.819849085809457,
+   "b_mae": 12.577990943890082,
+   "delta": -1.7581418580806276,
+   "ci": [
+    -6.047874964680698,
+    2.6558093299272536
+   ],
+   "better": 13,
+   "worse": 7
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 217.59579148984102,
+   "b_mae": 171.0640431532185,
+   "delta": 46.53174833662251,
+   "ci": [
+    -27.74085068342597,
+    132.56909671000108
+   ],
+   "better": 8,
+   "worse": 12
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 217.59579148984102,
+   "b_mae": 198.09085158065054,
+   "delta": 19.50493990919046,
+   "ci": [
+    -63.325526406641266,
+    117.43030102987605
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 37.60336557786921,
+   "b_mae": 39.317651810709506,
+   "delta": -1.714286232840297,
+   "ci": [
+    -8.903705525375493,
+    6.485882480745179
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 9.494765196538191,
+   "b_mae": 8.258367565078547,
+   "delta": 1.2363976314596454,
+   "ci": [
+    -1.6891526284458005,
+    4.465446944300942
+   ],
+   "better": 7,
+   "worse": 11
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 14.796970065596554,
+   "b_mae": 12.577990943890082,
+   "delta": 2.2189791217064703,
+   "ci": [
+    -1.0751927921893105,
+    5.973050552971579
+   ],
+   "better": 9,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 248.5853689887405,
+   "b_mae": 171.0640431532185,
+   "delta": 77.52132583552199,
+   "ci": [
+    -3.1006249999999995,
+    197.71358517430085
+   ],
+   "better": 6,
+   "worse": 13
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 248.5853689887405,
+   "b_mae": 198.09085158065054,
+   "delta": 50.494517408089926,
+   "ci": [
+    -36.96083504229252,
+    176.13041110788424
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 52.60292520982301,
+   "b_mae": 39.317651810709506,
+   "delta": 13.28527339911351,
+   "ci": [
+    -0.26972017749114485,
+    33.250580895446284
+   ],
+   "better": 9,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 13.989687069735064,
+   "b_mae": 8.258367565078547,
+   "delta": 5.731319504656515,
+   "ci": [
+    1.2870023211817363,
+    10.20373549683999
+   ],
+   "better": 5,
+   "worse": 14
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "mm_cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 13.73333380659028,
+   "b_mae": 12.577990943890082,
+   "delta": 1.1553428627001971,
+   "ci": [
+    -4.4831974201013,
+    8.850895042748293
+   ],
+   "better": 9,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 167.86243064018402,
+   "b_mae": 171.0640431532185,
+   "delta": -3.2016125130344903,
+   "ci": [
+    -48.90473040506675,
+    47.76004832871585
+   ],
+   "better": 12,
+   "worse": 8
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 167.86243064018402,
+   "b_mae": 198.09085158065054,
+   "delta": -30.22842094046656,
+   "ci": [
+    -87.44154472467305,
+    29.06169103798954
+   ],
+   "better": 13,
+   "worse": 7
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 40.275269620876855,
+   "b_mae": 39.317651810709506,
+   "delta": 0.9576178101673474,
+   "ci": [
+    -8.024703878092552,
+    10.907723430180612
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 6.963751305533438,
+   "b_mae": 8.258367565078547,
+   "delta": -1.294616259545109,
+   "ci": [
+    -5.314245635616709,
+    2.453280784375457
+   ],
+   "better": 10,
+   "worse": 9
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 10.459581710121538,
+   "b_mae": 12.577990943890082,
+   "delta": -2.1184092337685443,
+   "ci": [
+    -5.828425986951085,
+    1.6916770860180628
+   ],
+   "better": 14,
+   "worse": 6
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 218.2631666948755,
+   "b_mae": 171.0640431532185,
+   "delta": 47.19912354165699,
+   "ci": [
+    -30.76686940021,
+    145.31298199583057
+   ],
+   "better": 8,
+   "worse": 11
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 218.2631666948755,
+   "b_mae": 198.09085158065054,
+   "delta": 20.172315114224936,
+   "ci": [
+    -63.705276124244854,
+    122.42188589429871
+   ],
+   "better": 11,
+   "worse": 9
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 54.70029270171748,
+   "b_mae": 39.317651810709506,
+   "delta": 15.382640891007958,
+   "ci": [
+    4.832405887124068,
+    26.663684076158457
+   ],
+   "better": 6,
+   "worse": 14
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 8.867968172897793,
+   "b_mae": 8.258367565078547,
+   "delta": 0.6096006078192453,
+   "ci": [
+    -4.255879222222284,
+    5.379864959522051
+   ],
+   "better": 8,
+   "worse": 11
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 12.885950662026602,
+   "b_mae": 12.577990943890082,
+   "delta": 0.3079597181365171,
+   "ci": [
+    -6.201344449782197,
+    7.49796971527749
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 198.78296149754198,
+   "b_mae": 171.0640431532185,
+   "delta": 27.718918344323505,
+   "ci": [
+    -25.99803179584631,
+    85.32620668914888
+   ],
+   "better": 8,
+   "worse": 12
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 20,
+   "a_mae": 198.78296149754198,
+   "b_mae": 198.09085158065054,
+   "delta": 0.6921099168914339,
+   "ci": [
+    -57.190253993356336,
+    59.08976816189231
+   ],
+   "better": 10,
+   "worse": 10
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 53.55554833668227,
+   "b_mae": 39.317651810709506,
+   "delta": 14.237896525972769,
+   "ci": [
+    3.0583149625242587,
+    26.673520841755323
+   ],
+   "better": 6,
+   "worse": 13
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 13.467967518959572,
+   "b_mae": 8.258367565078547,
+   "delta": 5.209599953881025,
+   "ci": [
+    1.3553746456418412,
+    9.045524036886146
+   ],
+   "better": 5,
+   "worse": 15
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 20,
+   "a_mae": 20.22281167876111,
+   "b_mae": 12.577990943890082,
+   "delta": 7.644820734871021,
+   "ci": [
+    -1.6323147027940952,
+    22.411094274246544
+   ],
+   "better": 9,
+   "worse": 11
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "baseline",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 176.1776,
+   "b_mae": 177.12326530612245,
+   "delta": -0.9456653061224529,
+   "ci": [
+    -85.85624173469388,
+    119.4984019387755
+   ],
+   "better": 30,
+   "worse": 20
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 156.33700000000002,
+   "b_mae": 176.1776,
+   "delta": -19.840599999999995,
+   "ci": [
+    -137.66080000000002,
+    58.360484999999976
+   ],
+   "better": 16,
+   "worse": 29
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 156.33700000000002,
+   "b_mae": 177.12326530612245,
+   "delta": -20.78626530612245,
+   "ci": [
+    -61.42884948979592,
+    19.57654489795917
+   ],
+   "better": 28,
+   "worse": 22
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 25.896600000000003,
+   "b_mae": 29.7838,
+   "delta": -3.8872000000000027,
+   "ci": [
+    -26.95641,
+    10.869079999999997
+   ],
+   "better": 20,
+   "worse": 26
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 8.688600000000001,
+   "b_mae": 12.671,
+   "delta": -3.9824,
+   "ci": [
+    -8.939280000000002,
+    -0.33091500000000124
+   ],
+   "better": 26,
+   "worse": 19
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 10.2088,
+   "b_mae": 10.738,
+   "delta": -0.5291999999999999,
+   "ci": [
+    -3.411525,
+    2.0164599999999995
+   ],
+   "better": 25,
+   "worse": 21
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 1.1509999999999974,
+   "b_mae": 176.1776,
+   "delta": -175.0266,
+   "ci": [
+    -285.26270500000004,
+    -106.36935000000005
+   ],
+   "better": 48,
+   "worse": 2
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 1.1509999999999974,
+   "b_mae": 177.12326530612245,
+   "delta": -175.97226530612247,
+   "ci": [
+    -212.4114219387755,
+    -141.01013928571427
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.0789999999999996,
+   "b_mae": 29.7838,
+   "delta": -29.704800000000006,
+   "ci": [
+    -53.720479999999995,
+    -15.296525000000003
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.2539999999999996,
+   "b_mae": 12.671,
+   "delta": -12.417,
+   "ci": [
+    -18.41856,
+    -7.603370000000001
+   ],
+   "better": 49,
+   "worse": 1
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "cot_rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 2.2124,
+   "b_mae": 10.738,
+   "delta": -8.5256,
+   "ci": [
+    -13.142205,
+    -2.6083499999999993
+   ],
+   "better": 49,
+   "worse": 1
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 7.168999999999999,
+   "b_mae": 176.1776,
+   "delta": -169.0086,
+   "ci": [
+    -278.65009,
+    -99.55599000000001
+   ],
+   "better": 48,
+   "worse": 2
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 7.168999999999999,
+   "b_mae": 177.12326530612245,
+   "delta": -169.95426530612244,
+   "ci": [
+    -206.86091632653063,
+    -134.40631632653063
+   ],
+   "better": 48,
+   "worse": 2
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 1.5722000000000003,
+   "b_mae": 29.7838,
+   "delta": -28.211599999999997,
+   "ci": [
+    -52.43084,
+    -13.433445000000004
+   ],
+   "better": 48,
+   "worse": 2
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.4653999999999997,
+   "b_mae": 12.671,
+   "delta": -12.205600000000002,
+   "ci": [
+    -18.20142,
+    -7.386970000000001
+   ],
+   "better": 48,
+   "worse": 2
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "cond": "rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.5,
+   "b_mae": 10.738,
+   "delta": -10.238,
+   "ci": [
+    -13.348085,
+    -7.415375
+   ],
+   "better": 47,
+   "worse": 3
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "baseline",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 125.26,
+   "b_mae": 177.12326530612245,
+   "delta": -51.86326530612246,
+   "ci": [
+    -94.59837755102039,
+    -8.062969387755118
+   ],
+   "better": 31,
+   "worse": 19
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 111.544,
+   "b_mae": 125.26,
+   "delta": -13.716000000000003,
+   "ci": [
+    -63.6195,
+    36.21689999999999
+   ],
+   "better": 27,
+   "worse": 22
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 111.544,
+   "b_mae": 177.12326530612245,
+   "delta": -65.57926530612245,
+   "ci": [
+    -116.15124897959183,
+    -11.942959183673484
+   ],
+   "better": 32,
+   "worse": 18
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 19.487000000000002,
+   "b_mae": 22.667999999999996,
+   "delta": -3.1809999999999996,
+   "ci": [
+    -11.045349999999997,
+    4.943075
+   ],
+   "better": 32,
+   "worse": 18
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 12.033199999999999,
+   "b_mae": 7.537999999999999,
+   "delta": 4.4952000000000005,
+   "ci": [
+    0.6873349999999996,
+    9.036475
+   ],
+   "better": 22,
+   "worse": 28
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 11.765,
+   "b_mae": 10.232,
+   "delta": 1.5329999999999995,
+   "ci": [
+    -2.9090550000000004,
+    6.366444999999999
+   ],
+   "better": 24,
+   "worse": 24
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 3.9419999999999984,
+   "b_mae": 125.26,
+   "delta": -121.31800000000001,
+   "ci": [
+    -153.52240000000003,
+    -92.8136
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 3.9419999999999984,
+   "b_mae": 177.12326530612245,
+   "delta": -173.18126530612247,
+   "ci": [
+    -209.42995204081632,
+    -138.93233979591835
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.018400000000000104,
+   "b_mae": 22.667999999999996,
+   "delta": -22.649599999999996,
+   "ci": [
+    -28.469729999999995,
+    -17.485335
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.017999999999999693,
+   "b_mae": 7.537999999999999,
+   "delta": -7.520000000000001,
+   "ci": [
+    -9.87447,
+    -5.45958
+   ],
+   "better": 48,
+   "worse": 2
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "cot_rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 0.03819999999999997,
+   "b_mae": 10.232,
+   "delta": -10.1938,
+   "ci": [
+    -12.67905,
+    -7.866895
+   ],
+   "better": 50,
+   "worse": 0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 202.52,
+   "b_mae": 125.26,
+   "delta": 77.26,
+   "ci": [
+    17.5795,
+    145.08499999999995
+   ],
+   "better": 20,
+   "worse": 29
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 202.52,
+   "b_mae": 177.12326530612245,
+   "delta": 25.39673469387755,
+   "ci": [
+    -46.04805102040816,
+    108.26638775510199
+   ],
+   "better": 29,
+   "worse": 21
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 17.855999999999998,
+   "b_mae": 22.667999999999996,
+   "delta": -4.811999999999999,
+   "ci": [
+    -11.81415,
+    2.128149999999998
+   ],
+   "better": 31,
+   "worse": 18
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 7.408,
+   "b_mae": 7.537999999999999,
+   "delta": -0.1300000000000001,
+   "ci": [
+    -1.9579999999999995,
+    1.672
+   ],
+   "better": 24,
+   "worse": 20
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "least_to_most",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 9.304,
+   "b_mae": 10.232,
+   "delta": -0.9279999999999997,
+   "ci": [
+    -3.3880999999999997,
+    1.652
+   ],
+   "better": 26,
+   "worse": 21
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 142.9044,
+   "b_mae": 125.26,
+   "delta": 17.6444,
+   "ci": [
+    -29.96369,
+    66.90323000000001
+   ],
+   "better": 25,
+   "worse": 25
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 142.9044,
+   "b_mae": 177.12326530612245,
+   "delta": -34.21886530612245,
+   "ci": [
+    -84.46672040816328,
+    19.981714897959176
+   ],
+   "better": 29,
+   "worse": 21
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 27.607599999999998,
+   "b_mae": 22.667999999999996,
+   "delta": 4.9396,
+   "ci": [
+    -6.98143,
+    18.836734999999997
+   ],
+   "better": 27,
+   "worse": 22
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 8.0142,
+   "b_mae": 7.537999999999999,
+   "delta": 0.47620000000000023,
+   "ci": [
+    -1.7010449999999995,
+    2.788605
+   ],
+   "better": 25,
+   "worse": 25
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "oneshot_cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 10.329399999999998,
+   "b_mae": 10.232,
+   "delta": 0.09739999999999985,
+   "ci": [
+    -3.5387949999999986,
+    3.812849999999999
+   ],
+   "better": 24,
+   "worse": 25
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 182.09799999999998,
+   "b_mae": 125.26,
+   "delta": 56.838,
+   "ci": [
+    6.006400000000007,
+    106.27410000000002
+   ],
+   "better": 17,
+   "worse": 33
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 182.09799999999998,
+   "b_mae": 177.12326530612245,
+   "delta": 4.974734693877549,
+   "ci": [
+    -37.57236224489795,
+    47.45183775510203
+   ],
+   "better": 24,
+   "worse": 26
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 22.090599999999995,
+   "b_mae": 22.667999999999996,
+   "delta": -0.5774000000000005,
+   "ci": [
+    -7.195600000000001,
+    5.642229999999997
+   ],
+   "better": 25,
+   "worse": 25
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 9.3942,
+   "b_mae": 7.537999999999999,
+   "delta": 1.8562000000000005,
+   "ci": [
+    -1.2902899999999997,
+    4.9184399999999995
+   ],
+   "better": 18,
+   "worse": 32
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "rag",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 12.556600000000001,
+   "b_mae": 10.232,
+   "delta": 2.3246,
+   "ci": [
+    -0.7622099999999994,
+    5.393445
+   ],
+   "better": 21,
+   "worse": 28
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "energy_kcal",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 119.62,
+   "b_mae": 125.26,
+   "delta": -5.64,
+   "ci": [
+    -48.704,
+    35.140999999999984
+   ],
+   "better": 26,
+   "worse": 23
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "energy_kcal",
+   "ref": "mean_guess",
+   "n": 50,
+   "a_mae": 119.62,
+   "b_mae": 177.12326530612245,
+   "delta": -57.50326530612245,
+   "ci": [
+    -99.18388775510202,
+    -15.98740816326532
+   ],
+   "better": 32,
+   "worse": 18
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "carb_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 39.033,
+   "b_mae": 22.667999999999996,
+   "delta": 16.365000000000002,
+   "ci": [
+    -7.470599999999999,
+    55.010600000000004
+   ],
+   "better": 28,
+   "worse": 22
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "protein_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 21.4,
+   "b_mae": 7.537999999999999,
+   "delta": 13.862,
+   "ci": [
+    1.2110000000000003,
+    35.798075
+   ],
+   "better": 16,
+   "worse": 31
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "cond": "zero_cot",
+   "nutrient": "fat_g",
+   "ref": "baseline",
+   "n": 50,
+   "a_mae": 9.1504,
+   "b_mae": 10.232,
+   "delta": -1.0816,
+   "ci": [
+    -4.184,
+    1.9305499999999978
+   ],
+   "better": 22,
+   "worse": 25
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_open",
+   "level": "labels",
+   "cond": "zero_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": 0.0,
+   "ci": [
+    -0.09523809523809523,
+    0.08888888888888889
+   ],
+   "better": 2,
+   "worse": 2
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_open",
+   "level": "labels",
+   "cond": "cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": 0.0,
+   "ci": [
+    -0.09523809523809523,
+    0.08888888888888889
+   ],
+   "better": 2,
+   "worse": 2
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_open",
+   "level": "labels",
+   "cond": "oneshot_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": 0.045454545454545456,
+   "ci": [
+    -0.044444444444444446,
+    0.13333333333333333
+   ],
+   "better": 3,
+   "worse": 1
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_open",
+   "level": "labels",
+   "cond": "mm_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": 0.0,
+   "ci": [
+    -0.13636363636363635,
+    0.11627906976744186
+   ],
+   "better": 3,
+   "worse": 2
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_closed",
+   "level": "labels",
+   "cond": "zero_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": -0.045454545454545456,
+   "ci": [
+    -0.15555555555555556,
+    0.04878048780487805
+   ],
+   "better": 1,
+   "worse": 2
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_closed",
+   "level": "labels",
+   "cond": "cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": -0.06818181818181818,
+   "ci": [
+    -0.1590909090909091,
+    0.024390243902439025
+   ],
+   "better": 1,
+   "worse": 4
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_closed",
+   "level": "labels",
+   "cond": "oneshot_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": -0.1590909090909091,
+   "ci": [
+    -0.29545454545454547,
+    -0.023809523809523808
+   ],
+   "better": 1,
+   "worse": 6
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_closed",
+   "level": "labels",
+   "cond": "mm_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": -0.11363636363636363,
+   "ci": [
+    -0.22448979591836735,
+    -0.022222222222222223
+   ],
+   "better": 0,
+   "worse": 4
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_open",
+   "level": "labels",
+   "cond": "zero_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": 0.0,
+   "ci": [
+    -0.12195121951219512,
+    0.09302325581395349
+   ],
+   "better": 2,
+   "worse": 1
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_open",
+   "level": "labels",
+   "cond": "cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": 0.0,
+   "ci": [
+    -0.14285714285714285,
+    0.13636363636363635
+   ],
+   "better": 2,
+   "worse": 2
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_open",
+   "level": "labels",
+   "cond": "oneshot_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": 0.045454545454545456,
+   "ci": [
+    0.0,
+    0.10869565217391304
+   ],
+   "better": 2,
+   "worse": 0
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_open",
+   "level": "labels",
+   "cond": "mm_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": -0.06818181818181818,
+   "ci": [
+    -0.22727272727272727,
+    0.09090909090909091
+   ],
+   "better": 2,
+   "worse": 5
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_closed",
+   "level": "labels",
+   "cond": "zero_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": 0.0,
+   "ci": [
+    -0.06382978723404255,
+    0.06818181818181818
+   ],
+   "better": 1,
+   "worse": 1
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_closed",
+   "level": "labels",
+   "cond": "cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": -0.022727272727272728,
+   "ci": [
+    -0.09615384615384616,
+    0.05
+   ],
+   "better": 1,
+   "worse": 2
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_closed",
+   "level": "labels",
+   "cond": "oneshot_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": 0.0,
+   "ci": [
+    -0.06521739130434782,
+    0.06818181818181818
+   ],
+   "better": 1,
+   "worse": 1
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_closed",
+   "level": "labels",
+   "cond": "mm_cot",
+   "nutrient": "item_recall",
+   "ref": "baseline",
+   "n": 20,
+   "delta": 0.0,
+   "ci": [
+    -0.06521739130434782,
+    0.06818181818181818
+   ],
+   "better": 1,
+   "worse": 1
+  }
+ ],
+ "factorial": [
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "n": 20,
+   "mae": {
+    "baseline": 177.67490153932746,
+    "cot": 468.8961055060055,
+    "rag": 202.50905101597752,
+    "cot_rag": 239.953356404842
+   },
+   "effects": {
+    "cot_without_rag": {
+     "delta": 291.221203966678,
+     "ci": [
+      -20.9947840712477,
+      864.1242745394499
+     ]
+    },
+    "cot_with_rag": {
+     "delta": 37.4443053888645,
+     "ci": [
+      -27.66841238336734,
+      126.73994878683582
+     ]
+    },
+    "rag_without_cot": {
+     "delta": 24.83414947665002,
+     "ci": [
+      -28.608828967497516,
+      80.42155311399321
+     ]
+    },
+    "rag_with_cot": {
+     "delta": -228.94274910116346,
+     "ci": [
+      -821.720427282133,
+      114.91980492243515
+     ]
+    },
+    "interaction": {
+     "delta": -253.77689857781348,
+     "ci": [
+      -844.1042542189208,
+      84.29054400743833
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "level": "items",
+   "n": 20,
+   "mae": {
+    "baseline": 320.13817816014955,
+    "cot": 243.0581852981035,
+    "rag": 171.7354781971075,
+    "cot_rag": 187.43146374666748
+   },
+   "effects": {
+    "cot_without_rag": {
+     "delta": -77.07999286204598,
+     "ci": [
+      -239.7807771438012,
+      160.93496428209514
+     ]
+    },
+    "cot_with_rag": {
+     "delta": 15.695985549560003,
+     "ci": [
+      -47.98463879602885,
+      87.09831086227146
+     ]
+    },
+    "rag_without_cot": {
+     "delta": -148.40269996304198,
+     "ci": [
+      -220.59580476674816,
+      -74.95745119640227
+     ]
+    },
+    "rag_with_cot": {
+     "delta": -55.626721551436006,
+     "ci": [
+      -286.2837342823723,
+      100.5102584556115
+     ]
+    },
+    "interaction": {
+     "delta": 92.77597841160602,
+     "ci": [
+      -157.43796561318393,
+      269.4316542349769
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "n": 50,
+   "mae": {
+    "baseline": 156.8,
+    "cot": 346.62200000000007,
+    "rag": 283.99,
+    "cot_rag": 111.45299999999999
+   },
+   "effects": {
+    "cot_without_rag": {
+     "delta": 189.82199999999997,
+     "ci": [
+      10.383299999999997,
+      481.2965499999999
+     ]
+    },
+    "cot_with_rag": {
+     "delta": -172.53700000000003,
+     "ci": [
+      -380.25485,
+      114.26062499999954
+     ]
+    },
+    "rag_without_cot": {
+     "delta": 127.19,
+     "ci": [
+      11.1057,
+      261.92879999999997
+     ]
+    },
+    "rag_with_cot": {
+     "delta": -235.16900000000004,
+     "ci": [
+      -579.7489500000001,
+      96.76112499999984
+     ]
+    },
+    "interaction": {
+     "delta": -362.35900000000004,
+     "ci": [
+      -732.1532,
+      8.512599999999948
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "level": "items",
+   "n": 50,
+   "mae": {
+    "baseline": 214.57480000000004,
+    "cot": 177.3464,
+    "rag": 116.95819999999999,
+    "cot_rag": 0.594999999999996
+   },
+   "effects": {
+    "cot_without_rag": {
+     "delta": -37.2284,
+     "ci": [
+      -87.6909,
+      12.287139999999985
+     ]
+    },
+    "cot_with_rag": {
+     "delta": -116.36319999999999,
+     "ci": [
+      -238.19510000000002,
+      -28.98516
+     ]
+    },
+    "rag_without_cot": {
+     "delta": -97.6166,
+     "ci": [
+      -198.00254500000003,
+      32.36344999999994
+     ]
+    },
+    "rag_with_cot": {
+     "delta": -176.75140000000002,
+     "ci": [
+      -236.79722500000003,
+      -126.00720000000003
+     ]
+    },
+    "interaction": {
+     "delta": -79.1348,
+     "ci": [
+      -215.86523999999997,
+      31.911649999999856
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "totals",
+   "n": 20,
+   "mae": {
+    "baseline": 171.0640431532185,
+    "cot": 170.76759597520396,
+    "rag": 218.2631666948755,
+    "cot_rag": 220.307816752394
+   },
+   "effects": {
+    "cot_without_rag": {
+     "delta": -0.2964471780144947,
+     "ci": [
+      -56.20086217859598,
+      61.58582892593146
+     ]
+    },
+    "cot_with_rag": {
+     "delta": 2.0446500575185156,
+     "ci": [
+      -59.476473747012,
+      59.00746805825566
+     ]
+    },
+    "rag_without_cot": {
+     "delta": 47.19912354165699,
+     "ci": [
+      -30.76686940021,
+      145.31298199583057
+     ]
+    },
+    "rag_with_cot": {
+     "delta": 49.54022077719001,
+     "ci": [
+      -29.868164500765793,
+      134.90741890814232
+     ]
+    },
+    "interaction": {
+     "delta": 2.3410972355330073,
+     "ci": [
+      -97.64243406945667,
+      86.8109826866401
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "level": "items",
+   "n": 20,
+   "mae": {
+    "baseline": 152.7831462952035,
+    "cot": 179.238352072762,
+    "rag": 163.43632875936748,
+    "cot_rag": 136.98031988365102
+   },
+   "effects": {
+    "cot_without_rag": {
+     "delta": 26.455205777558508,
+     "ci": [
+      -23.34856747488228,
+      78.24473537040157
+     ]
+    },
+    "cot_with_rag": {
+     "delta": -26.456008875716503,
+     "ci": [
+      -59.719025702063526,
+      5.237964160326849
+     ]
+    },
+    "rag_without_cot": {
+     "delta": 10.653182464163999,
+     "ci": [
+      -46.46184717964479,
+      71.71029353086284
+     ]
+    },
+    "rag_with_cot": {
+     "delta": -42.258032189111006,
+     "ci": [
+      -108.35568968861863,
+      19.260199271698088
+     ]
+    },
+    "interaction": {
+     "delta": -52.911214653274996,
+     "ci": [
+      -105.3227035414226,
+      -6.997286649462658
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "totals",
+   "n": 50,
+   "mae": {
+    "baseline": 125.26,
+    "cot": 111.544,
+    "rag": 182.09799999999998,
+    "cot_rag": 3.9419999999999984
+   },
+   "effects": {
+    "cot_without_rag": {
+     "delta": -13.716000000000003,
+     "ci": [
+      -63.6195,
+      36.21689999999999
+     ]
+    },
+    "cot_with_rag": {
+     "delta": -178.15600000000003,
+     "ci": [
+      -219.43920000000003,
+      -138.73800000000003
+     ]
+    },
+    "rag_without_cot": {
+     "delta": 56.838,
+     "ci": [
+      6.006400000000007,
+      106.27410000000002
+     ]
+    },
+    "rag_with_cot": {
+     "delta": -107.60199999999999,
+     "ci": [
+      -144.80745,
+      -74.11595
+     ]
+    },
+    "interaction": {
+     "delta": -164.44,
+     "ci": [
+      -228.98630000000003,
+      -98.69815000000003
+     ]
+    }
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "level": "items",
+   "n": 50,
+   "mae": {
+    "baseline": 176.1776,
+    "cot": 156.33700000000002,
+    "rag": 7.168999999999999,
+    "cot_rag": 1.1509999999999974
+   },
+   "effects": {
+    "cot_without_rag": {
+     "delta": -19.840599999999995,
+     "ci": [
+      -137.66080000000002,
+      58.360484999999976
+     ]
+    },
+    "cot_with_rag": {
+     "delta": -6.018000000000001,
+     "ci": [
+      -13.410000000000002,
+      0.03999999999999886
+     ]
+    },
+    "rag_without_cot": {
+     "delta": -169.0086,
+     "ci": [
+      -278.65009,
+      -99.55599000000001
+     ]
+    },
+    "rag_with_cot": {
+     "delta": -155.186,
+     "ci": [
+      -193.67135000000002,
+      -120.03585
+     ]
+    },
+    "interaction": {
+     "delta": 13.822599999999998,
+     "ci": [
+      -64.23048999999999,
+      132.83111999999988
+     ]
+    }
+   }
+  }
+ ],
+ "items_audit": [
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "cond": "baseline",
+   "items": {
+    "items": 43,
+    "id_in_candidates": 0,
+    "id_null": 0,
+    "multiplication_ok": 6
+   },
+   "responses": {
+    "responses": 20,
+    "sum_ok": 16,
+    "all_id_ok": 0,
+    "all_mult_ok": 4,
+    "item_count_ok": 19,
+    "fully_consistent": 4
+   }
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "cond": "cot",
+   "items": {
+    "items": 44,
+    "id_in_candidates": 0,
+    "id_null": 3,
+    "multiplication_ok": 42
+   },
+   "responses": {
+    "responses": 20,
+    "sum_ok": 20,
+    "all_id_ok": 0,
+    "all_mult_ok": 19,
+    "item_count_ok": 20,
+    "fully_consistent": 19
+   }
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "cond": "cot_rag",
+   "items": {
+    "items": 44,
+    "id_in_candidates": 44,
+    "id_null": 0,
+    "values_match_cited": 44,
+    "multiplication_ok": 41
+   },
+   "responses": {
+    "responses": 20,
+    "sum_ok": 18,
+    "all_id_ok": 20,
+    "all_mult_ok": 18,
+    "item_count_ok": 20,
+    "fully_consistent": 16
+   }
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "image_nutrition",
+   "cond": "rag",
+   "items": {
+    "items": 45,
+    "id_in_candidates": 45,
+    "id_null": 0,
+    "values_match_cited": 45,
+    "multiplication_ok": 43
+   },
+   "responses": {
+    "responses": 20,
+    "sum_ok": 16,
+    "all_id_ok": 20,
+    "all_mult_ok": 19,
+    "item_count_ok": 19,
+    "fully_consistent": 15
+   }
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "cond": "baseline",
+   "items": {
+    "items": 131,
+    "id_in_candidates": 0,
+    "id_null": 2,
+    "multiplication_ok": 128
+   },
+   "responses": {
+    "responses": 50,
+    "sum_ok": 33,
+    "all_id_ok": 0,
+    "all_mult_ok": 47,
+    "item_count_ok": 42,
+    "fully_consistent": 31
+   }
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "cond": "cot",
+   "items": {
+    "items": 128,
+    "id_in_candidates": 0,
+    "id_null": 101,
+    "multiplication_ok": 125
+   },
+   "responses": {
+    "responses": 50,
+    "sum_ok": 49,
+    "all_id_ok": 0,
+    "all_mult_ok": 49,
+    "item_count_ok": 45,
+    "fully_consistent": 48
+   }
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "cond": "cot_rag",
+   "items": {
+    "items": 123,
+    "id_in_candidates": 123,
+    "id_null": 0,
+    "values_match_cited": 123,
+    "multiplication_ok": 121
+   },
+   "responses": {
+    "responses": 50,
+    "sum_ok": 49,
+    "all_id_ok": 50,
+    "all_mult_ok": 48,
+    "item_count_ok": 50,
+    "fully_consistent": 47
+   }
+  },
+  {
+   "model": "qwen2_5_vl_7b",
+   "task": "text_nutrition",
+   "cond": "rag",
+   "items": {
+    "items": 139,
+    "id_in_candidates": 139,
+    "id_null": 0,
+    "values_match_cited": 139,
+    "multiplication_ok": 128
+   },
+   "responses": {
+    "responses": 50,
+    "sum_ok": 29,
+    "all_id_ok": 50,
+    "all_mult_ok": 40,
+    "item_count_ok": 48,
+    "fully_consistent": 24
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "cond": "baseline",
+   "items": {
+    "items": 44,
+    "id_in_candidates": 0,
+    "id_null": 44,
+    "multiplication_ok": 44
+   },
+   "responses": {
+    "responses": 20,
+    "sum_ok": 19,
+    "all_id_ok": 0,
+    "all_mult_ok": 20,
+    "item_count_ok": 20,
+    "fully_consistent": 19
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "cond": "cot",
+   "items": {
+    "items": 32,
+    "id_in_candidates": 0,
+    "id_null": 19,
+    "multiplication_ok": 32
+   },
+   "responses": {
+    "responses": 20,
+    "sum_ok": 19,
+    "all_id_ok": 0,
+    "all_mult_ok": 20,
+    "item_count_ok": 13,
+    "fully_consistent": 19
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "cond": "cot_rag",
+   "items": {
+    "items": 46,
+    "id_in_candidates": 46,
+    "id_null": 0,
+    "values_match_cited": 46,
+    "multiplication_ok": 46
+   },
+   "responses": {
+    "responses": 20,
+    "sum_ok": 19,
+    "all_id_ok": 20,
+    "all_mult_ok": 20,
+    "item_count_ok": 19,
+    "fully_consistent": 19
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "image_nutrition",
+   "cond": "rag",
+   "items": {
+    "items": 44,
+    "id_in_candidates": 44,
+    "id_null": 0,
+    "values_match_cited": 44,
+    "multiplication_ok": 44
+   },
+   "responses": {
+    "responses": 20,
+    "sum_ok": 19,
+    "all_id_ok": 20,
+    "all_mult_ok": 20,
+    "item_count_ok": 20,
+    "fully_consistent": 19
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "cond": "baseline",
+   "items": {
+    "items": 115,
+    "id_in_candidates": 0,
+    "id_null": 115,
+    "multiplication_ok": 113
+   },
+   "responses": {
+    "responses": 50,
+    "sum_ok": 47,
+    "all_id_ok": 0,
+    "all_mult_ok": 48,
+    "item_count_ok": 42,
+    "fully_consistent": 45
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "cond": "cot",
+   "items": {
+    "items": 85,
+    "id_in_candidates": 0,
+    "id_null": 70,
+    "multiplication_ok": 83
+   },
+   "responses": {
+    "responses": 50,
+    "sum_ok": 50,
+    "all_id_ok": 0,
+    "all_mult_ok": 48,
+    "item_count_ok": 24,
+    "fully_consistent": 48
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "cond": "cot_rag",
+   "items": {
+    "items": 139,
+    "id_in_candidates": 139,
+    "id_null": 0,
+    "values_match_cited": 139,
+    "multiplication_ok": 138
+   },
+   "responses": {
+    "responses": 50,
+    "sum_ok": 41,
+    "all_id_ok": 50,
+    "all_mult_ok": 49,
+    "item_count_ok": 41,
+    "fully_consistent": 40
+   }
+  },
+  {
+   "model": "qwen3_vl_4b",
+   "task": "text_nutrition",
+   "cond": "rag",
+   "items": {
+    "items": 119,
+    "id_in_candidates": 119,
+    "id_null": 0,
+    "values_match_cited": 119,
+    "multiplication_ok": 116
+   },
+   "responses": {
+    "responses": 50,
+    "sum_ok": 45,
+    "all_id_ok": 50,
+    "all_mult_ok": 47,
+    "item_count_ok": 47,
+    "fully_consistent": 42
+   }
+  }
+ ],
+ "n_predictions": 1980
+}
