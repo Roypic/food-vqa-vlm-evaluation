@@ -6,21 +6,24 @@ This repository evaluates off-the-shelf vision-language models below 70B on food
 
 The v1 CoT prompts asked for JSON only, limited reasoning to 80 words, and placed `reasoning_summary` after the totals, so in the prescribed order the reasoning could not inform the prediction. v1 also contained numerical examples. v1 results below are kept as reported, but they **should not be used to judge whether CoT helps**. v2 lets the model reason freely first, constrains only the final JSON, removes numerical examples, and adds RAG-only. Protocol: [`docs/free_reasoning_protocol.md`](docs/free_reasoning_protocol.md); all tables: [`results/v2/RESULTS.md`](results/v2/RESULTS.md).
 
-Energy MAE (kcal), totals output; paired change vs baseline with bootstrap 95% CI. 1,980 answers, all with valid JSON.
+Energy MAE (kcal), totals output, with the median absolute error of CoT + RAG and its paired change vs baseline (bootstrap 95% CI). Five models, 4,950 answers, all valid JSON.
 
-| Model, task | Baseline | CoT | RAG only | CoT + RAG | CoT + RAG vs baseline |
-|---|---:|---:|---:|---:|---:|
-| Qwen3-VL-4B, text | 125.3 | 111.5 | 182.1 | 3.9 | -121.3 [-153.5, -92.8] |
-| Qwen2.5-VL-7B, text | 156.8 | 346.6 | 284.0 | 111.5 (median error 0.3) | -45.3 [-182.8, 192.1] |
-| Qwen3-VL-4B, image | 171.1 | 170.8 | 218.3 | 220.3 | +49.2 [-18.5, 122.1] |
-| Qwen2.5-VL-7B, image | 177.7 | 468.9 | 202.5 | 240.0 | +62.3 [-15.5, 166.5] |
+| Text (50 questions) | Baseline | CoT | RAG only | CoT + RAG | Median, CoT + RAG | CoT + RAG vs baseline |
+|---|---:|---:|---:|---:|---:|---:|
+| Qwen3-VL-4B | 125.3 | 111.5 | 182.1 | 3.9 | 0.3 | -121.3 [-153.5, -92.8] |
+| Qwen2.5-VL-7B | 156.8 | 346.6 | 284.0 | 111.5 | 0.3 | -45.3 [-182.8, 192.1] |
+| InternVL3.5-4B | 170.9 | 189.7 | 177.1 | 378.8 | 0.3 | +207.9 [-238.1, 996.7] |
+| Phi-4-multimodal | 317.7 | 194.9 | 192.6 | 23.2 | 0.3 | -294.5 [-406.9, -191.0] |
+| SmolVLM2-2.2B | 559.6 | 9,452 | 309.0 | 3,420 | 304.5 | +2,860.7 [108.7, 6,667.5] |
 
-- Text: retrieval and reasoning work together. Neither alone helps; CoT + RAG is nearly exact for Qwen3. For Qwen2.5 the mean is driven by one answer that is ten times too large. The questions state grams, and the targets appear to use the same FDC values, so this is lookup and arithmetic rather than nutrition estimation in general.
-- Images: no condition is significantly better than the baseline.
-- Of 26 comparisons with the baseline, 1 is significantly better and 9 worse (uncorrected).
-- Recognition: no CoT variant significantly improves item recall (16 comparisons); two are worse for Qwen2.5 closed-set.
-- In the items output without records, Qwen3 CoT often loops while inventing FDC IDs (33 of 50 text and 10 of 20 image answers reach the reasoning cap); that cell should not be interpreted.
-- v2 uses a different inference stack and was designed after the v1 results were known, so it is a corrected rerun, not an independent confirmation.
+- Text: with CoT + RAG the median error is 0.3 kcal for four of five models. The means of Qwen2.5 and InternVL3.5 are driven by one unit error each. The questions state grams, and the targets appear to use the same FDC values, so this is lookup and arithmetic rather than nutrition estimation in general. Medians were added after seeing the results.
+- Images: with the totals output, no condition is significantly better than the baseline for any model.
+- Of 65 comparisons with the baseline (totals output), 7 are significantly better and 18 worse (uncorrected).
+- Recognition: none of 40 CoT comparisons significantly improves item recall; 8 are worse.
+- Very large answers were inspected: they are unit errors by the models (for example, not dividing by 100) and the final JSON usually repeats the number in the reasoning. The grammar allows five integer digits, which shortens some six-digit SmolVLM2 answers.
+- Phi-4 gives almost no reasoning on images with structured CoT and CoT + RAG (see the "No reasoning" column), so those cells do not test CoT.
+- The item-level baselines of Qwen3 CoT (loops while inventing FDC IDs; 33 of 50 text and 10 of 20 image answers reach the cap), Phi-4 and InternVL3.5 (large unit errors) should not be interpreted.
+- v2 uses a different inference stack and was designed after the v1 results were known, so it is a corrected rerun, not an independent confirmation. Phi-4, InternVL3.5 and SmolVLM2 were added after the Qwen v2 results, with the same requests.
 
 ```bash
 python src/build_v2_requests.py --data-root data/raw --out REQUESTS.jsonl

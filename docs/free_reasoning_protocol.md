@@ -26,3 +26,6 @@ One-shot CoT demonstrates the method in words and symbols without numbers; it is
 - Diagnostics: cap hits, all-zero totals, share of the most frequent totals vector, invalid outputs. Invalid outputs reduce coverage and are never repaired.
 - Items output, RAG conditions: classify separately (a) cited ID among the candidates, (b) stated per-100-g values equal the cited record, (c) item value = weight x stated per-100-g, (d) totals = sum of items. Tolerance: the larger of 2% and 2 kcal (1 g for macronutrients). Agreement is descriptive; a mismatch does not identify its cause.
 - Code-computed totals (hybrid system) are a separate exploration and are not mixed into these tables.
+
+## Addendum (2026-12-01, after the Qwen v2 results)
+The same frozen requests were run on InternVL3.5-4B, Phi-4-multimodal and SmolVLM2-2.2B with their own chat templates and image preprocessing (Phi-4 uses its vision adapter for image tasks). Added post hoc: median absolute error and a count of answers with almost no reasoning.
