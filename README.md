@@ -199,6 +199,7 @@ These scripts read private per-example files and cannot run from this repository
 python src/constant_reference.py PER_EXAMPLE_CSV OUT_JSON
 python src/paired_ci_main.py PER_EXAMPLE_CSV OUT_JSON
 python src/rescore_auditable_harness.py PROJECT_ROOT OUT_JSON
+python src/check_text_targets.py DATA_ROOT   # text targets = top retrieved FDC record x grams
 ```
 
 ## Data and scope
