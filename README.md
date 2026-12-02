@@ -16,7 +16,7 @@ Energy MAE (kcal), totals output, with the median absolute error of CoT + RAG an
 | Phi-4-multimodal | 317.7 | 194.9 | 192.6 | 23.2 | 0.3 | -294.5 [-406.9, -191.0] |
 | SmolVLM2-2.2B | 559.6 | 9,452 | 309.0 | 3,420 | 304.5 | +2,860.7 [108.7, 6,667.5] |
 
-- Text: with CoT + RAG the median error is 0.3 kcal for four of five models. The means of Qwen2.5 and InternVL3.5 are driven by one unit error each. The questions state grams, and the targets appear to use the same FDC values, so this is lookup and arithmetic rather than nutrition estimation in general. Medians were added after seeing the results.
+- Text: with CoT + RAG the median error is 0.3 kcal for four of five models. The means of Qwen2.5 and InternVL3.5 are driven by one unit error each. The questions state grams, and the energy targets equal the top retrieved FDC record times the stated grams (within 0.5 kcal for all 50 questions, checked), so this is lookup and arithmetic rather than nutrition estimation in general. Medians were added after seeing the results.
 - Images: with the totals output, no condition is significantly better than the baseline for any model.
 - Of 65 comparisons with the baseline (totals output), 7 are significantly better and 18 worse (uncorrected).
 - Recognition: none of 40 CoT comparisons significantly improves item recall; 8 are worse.
