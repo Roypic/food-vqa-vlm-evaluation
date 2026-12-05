@@ -34,3 +34,6 @@ __pycache__/
 .vscode/
 .DS_Store
 
+
+# Generated report tables and figures (figures include dataset photos).
+outputs/

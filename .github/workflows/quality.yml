@@ -13,7 +13,7 @@ jobs:
         with:
           python-version: "3.11"
       - name: Compile Python sources
-        run: python -m compileall -q src
+        run: python -m compileall -q src analysis
       - name: Validate curated JSON artifacts
         run: |
           python -m json.tool results/metrics.json >/dev/null

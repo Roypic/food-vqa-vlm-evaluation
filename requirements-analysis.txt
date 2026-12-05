@@ -1,0 +1,3 @@
+# scoring, report tables and figures
+-r requirements.txt
+matplotlib>=3.8
